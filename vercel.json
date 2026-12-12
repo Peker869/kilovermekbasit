@@ -1,0 +1,22 @@
+{
+  "functions": { "api/site.js": { "includeFiles": "content/**" }, "api/admin.js": { "includeFiles": "content/pages/**" }, "api/randevu.js": { "includeFiles": "content/seed.json" } },
+  "rewrites": [
+    { "source": "/admin", "destination": "/admin/index.html" },
+    { "source": "/img/:id", "destination": "/api/site?img=:id" },
+    { "source": "/robots.txt", "destination": "/api/site?p=__robots" },
+    { "source": "/sitemap.xml", "destination": "/api/site?p=__sitemap" },
+    { "source": "/api/admin/:action", "destination": "/api/admin?a=:action" },
+    { "source": "/", "destination": "/api/site?p=index" },
+    { "source": "/:page", "destination": "/api/site?p=:page" }
+  ],
+  "headers": [
+    { "source": "/(.*)", "headers": [
+      { "key": "X-Content-Type-Options", "value": "nosniff" },
+      { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+      { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+      { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" } ] },
+    { "source": "/admin(.*)", "headers": [
+      { "key": "Content-Security-Policy", "value": "default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; frame-ancestors 'self'; base-uri 'none'; form-action 'self'" },
+      { "key": "Cache-Control", "value": "no-store" } ] }
+  ]
+}
