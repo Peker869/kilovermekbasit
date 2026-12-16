@@ -7,13 +7,13 @@
     tap: 'Tap to continue', close: 'Close', prev: 'Previous', next: 'Next', pause: 'Paused',
     ctaT: 'Let’s build a plan that suits you.', ctaS: 'Leave your contact details and I will reach out. The first call is free.',
     ctaB: 'Request an appointment', ctaHref: '/en-contact', nextStory: 'Next story →', full: 'Read the full article', go: 'Open the related page',
-    dis: 'General information, not medical advice.', open: 'Open story: '
+    dis: 'General information, not medical advice.', open: 'Open story: ', video: 'Watch the video', again: 'Watch again', read: 'Read the article'
   } : {
     label: 'Hikâyeleri izle', tape: 'Ölç · haftada bir · aynı yerden', watch: 'Hikâyeyi izle', sec: ' sn', story: 'Hikâye',
     tap: 'İlerlemek için dokun', close: 'Kapat', prev: 'Önceki', next: 'Sonraki', pause: 'Duraklatıldı',
     ctaT: 'Sana uygun planı birlikte kuralım.', ctaS: 'İletişim bilgini bırak, sana ben ulaşırım. İlk görüşme ücretsiz.',
     ctaB: 'Randevu talep et', ctaHref: '/iletisim', nextStory: 'Sonraki hikâye →', full: 'Yazının tamamını oku', go: 'İlgili sayfaya git',
-    dis: 'Genel bilgidir, tıbbi tavsiye yerine geçmez.', open: 'Hikâyeyi aç: '
+    dis: 'Genel bilgidir, tıbbi tavsiye yerine geçmez.', open: 'Hikâyeyi aç: ', video: 'Videoyu izle', again: 'Tekrar izle', read: 'Yazıyı oku'
   };
   var THEMES = {
     yuru:   { img: '/blog-yuru.jpg', pos: '50% 50%', re: /yürü|hareket|spor|egzersiz|masa b|walk|move|exercise|desk|active|steps/i },
@@ -61,6 +61,7 @@
   var stories = [], ov = null, cur = null, si = 0, t0 = 0, elapsed = 0, dur = 5000, raf = 0, held = false, lastFocus = null;
 
   function open(i, from) {
+    if (stories[i].video) return openVideo(i, from);
     close(true);
     cur = i; si = 0; lastFocus = from || document.activeElement;
     var s = stories[i];
@@ -98,6 +99,46 @@
     try { history.replaceState(null, '', '#story-' + (i + 1)); } catch (e) {}
     cl.focus();
     show(0);
+  }
+
+
+  function openVideo(i, from) {
+    close(true);
+    cur = i; lastFocus = from || document.activeElement;
+    var s = stories[i];
+    ov = el('div', 'bs-ov'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); ov.setAttribute('aria-label', s.title);
+    var stage = el('div', 'bs-stage bs-vstage'); ov.appendChild(stage);
+    var v = document.createElement('video');
+    v.src = s.video.src; v.poster = s.video.poster; v.autoplay = true; v.muted = true; v.playsInline = true; v.preload = 'auto'; v.setAttribute('playsinline', ''); v.setAttribute('aria-label', s.title);
+    v.className = 'bs-video'; stage.appendChild(v);
+    var bar = el('div', 'bs-vbar'), fill = el('b'); bar.appendChild(fill); stage.appendChild(bar);
+    var top = el('div', 'bs-top bs-vtop');
+    var cl = el('button', null, '\u00d7'); cl.type = 'button'; cl.setAttribute('aria-label', T.close); cl.addEventListener('click', function () { close(); });
+    top.appendChild(el('span', 'nm', '')); top.appendChild(cl); stage.appendChild(top);
+    var tap = el('button', 'bs-vtap'); tap.type = 'button'; tap.setAttribute('aria-label', 'Oynat / Duraklat');
+    tap.addEventListener('click', function () { if (v.paused) v.play(); else v.pause(); });
+    stage.appendChild(tap);
+    var pz = el('div', 'bs-pause', T.pause); stage.appendChild(pz);
+    v.addEventListener('pause', function () { if (!v.ended) stage.classList.add('paused'); });
+    v.addEventListener('play', function () { stage.classList.remove('paused'); end.hidden = true; });
+    v.addEventListener('timeupdate', function () { if (v.duration) fill.style.transform = 'scaleX(' + (v.currentTime / v.duration) + ')'; });
+    var end = el('div', 'bs-vend'); end.hidden = true;
+    var cta = el('div', 'bs-cta');
+    var a1 = el('a', 'pri', T.ctaB); a1.href = T.ctaHref; cta.appendChild(a1);
+    var b0 = el('button', null, T.again); b0.type = 'button'; b0.addEventListener('click', function () { v.currentTime = 0; v.play(); }); cta.appendChild(b0);
+    if (cur < stories.length - 1) { var b2 = el('button', null, T.nextStory); b2.type = 'button'; b2.addEventListener('click', function () { open(cur + 1); }); cta.appendChild(b2); }
+    var b3 = el('button', null, T.read); b3.type = 'button'; b3.addEventListener('click', function () { var a = s.art; close(); var d = a.querySelector('details'); if (d) d.open = true; a.scrollIntoView({ behavior: REDUCED ? 'auto' : 'smooth', block: 'center' }); }); cta.appendChild(b3);
+    end.appendChild(cta); stage.appendChild(end);
+    v.addEventListener('ended', function () { end.hidden = false; stage.classList.remove('paused'); b0.focus(); });
+    var pa = el('button', 'bs-arrow l', '\u2039'); pa.type = 'button'; pa.setAttribute('aria-label', T.prev); pa.addEventListener('click', function () { if (cur > 0) open(cur - 1); });
+    var na = el('button', 'bs-arrow r', '\u203a'); na.type = 'button'; na.setAttribute('aria-label', T.next); na.addEventListener('click', function () { if (cur < stories.length - 1) open(cur + 1); });
+    ov.appendChild(pa); ov.appendChild(na);
+    ov.addEventListener('pointerdown', function (e) { if (e.target === ov) close(); });
+    document.body.appendChild(ov);
+    document.documentElement.style.overflow = 'hidden';
+    try { history.replaceState(null, '', '#story-' + (i + 1)); } catch (e) {}
+    cl.focus();
+    var pr = v.play(); if (pr && pr.catch) pr.catch(function () { stage.classList.add('paused'); });
   }
 
   function show(n) {
@@ -172,16 +213,17 @@
     if (e.key === 'Escape') close();
     else if (e.key === 'ArrowRight') go(1);
     else if (e.key === 'ArrowLeft') go(-1);
-    else if (e.key === ' ' && e.target === document.body) { e.preventDefault(); hold(!held); }
+    else if (e.key === ' ' && e.target === document.body) { e.preventDefault(); var vv = ov.querySelector('video'); if (vv) { if (vv.paused) vv.play(); else vv.pause(); } else hold(!held); }
     else if (e.key === 'Tab') {
-      var f = ov.querySelectorAll('button:not(.bs-hit),a[href]'); if (!f.length) return;
+      var f = ov.querySelectorAll('button:not(.bs-hit):not(.bs-vtap),a[href]'); if (!f.length) return;
       var first = f[0], lastEl = f[f.length - 1];
       if (e.shiftKey && document.activeElement === first) { e.preventDefault(); lastEl.focus(); }
       else if (!e.shiftKey && document.activeElement === lastEl) { e.preventDefault(); first.focus(); }
     }
   });
-  document.addEventListener('visibilitychange', function () { if (ov) hold(document.hidden); });
+  document.addEventListener('visibilitychange', function () { if (ov && !ov.querySelector('video')) hold(document.hidden); });
 
+  var VID = {};
   function init() {
     var posts = document.querySelector('.posts');
     if (!posts) return;
@@ -189,6 +231,7 @@
     if (!arts.length) return;
     var sec = posts.parentNode; sec.classList.add('bs-on');
     stories = arts.map(collect);
+    stories.forEach(function (st) { var v = VID[st.title]; if (v) { st.video = { src: '/video/' + v.slug + '.mp4', poster: '/video/' + v.slug + '.jpg', secs: v.secs }; st.th = { img: st.video.poster, pos: '50% 22%' }; st.secs = v.secs; } });
     // mezura şeridi + hikâye halkaları
     var tape = el('div', 'bs-tape'); tape.setAttribute('aria-hidden', 'true'); tape.appendChild(el('i')); tape.appendChild(el('b', null, T.tape));
     var lab = el('div', 'bs-label', T.label), rail = el('div', 'bs-rail'); rail.setAttribute('role', 'list');
@@ -203,8 +246,8 @@
     stories.forEach(function (s, i) {
       var m = el('button', 'bs-media'); m.type = 'button'; m.setAttribute('aria-label', T.open + s.title);
       var bg = el('span', 'bg'); bg.style.cssText = s.th.img ? bgStyle(s.th) : 'background:radial-gradient(90% 80% at 20% 10%,#7be0b5,transparent 60%),linear-gradient(150deg,#0d5c45,#06241b)'; m.appendChild(bg); if (!s.th.img) bg.insertAdjacentHTML('beforeend', GLASS);
-      m.appendChild(el('span', 'bs-badge', (i === 0 ? '★ ' : '') + s.meta));
-      var pl = el('span', 'bs-play'); pl.innerHTML = '<svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg>'; pl.appendChild(document.createTextNode(T.watch + ' · ' + s.secs + T.sec)); m.appendChild(pl);
+      m.appendChild(el('span', 'bs-badge', (i === 0 ? '★ ' : '') + (s.video ? 'VIDEO · ' : '') + s.meta));
+      var pl = el('span', 'bs-play'); pl.innerHTML = '<svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg>'; pl.appendChild(document.createTextNode((s.video ? T.video : T.watch) + ' · ' + s.secs + T.sec)); m.appendChild(pl);
       m.addEventListener('click', function () { open(i, m); });
       s.art.insertBefore(m, s.art.firstChild);
     });
@@ -215,5 +258,11 @@
     var m = /^#story-(\d+)$/.exec(location.hash);
     if (m && stories[+m[1] - 1]) open(+m[1] - 1);
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+  function boot() {
+    fetch(EN ? '/video/liste-en.json' : '/video/liste.json').then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }).then(function (l) {
+      if (Array.isArray(l)) l.forEach(function (v) { VID[v.title] = v; });
+      init();
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
 })();

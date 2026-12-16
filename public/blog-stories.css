@@ -95,3 +95,18 @@
   .bs-on h1.pt,.bs-tape i,.bs-ring,.bs-ring span,.bs-bg,.bs-body>*,.bs-stage{animation:none!important}
   .bs-on .post{opacity:1;transform:none}.bs-media>span.bg{transition:none}
 }
+
+/* ---- Gerçek video oynatıcı ---- */
+.bs-vstage{background:#04120d}
+.bs-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#04120d}
+.bs-vbar{position:absolute;left:14px;right:14px;top:12px;height:4px;border-radius:3px;background:rgba(255,255,255,.3);overflow:hidden;z-index:4}
+.bs-vbar b{display:block;height:100%;background:#fff;transform:scaleX(0);transform-origin:left}
+.bs-vtop{justify-content:flex-end;top:22px}
+.bs-vtap{all:unset;position:absolute;inset:60px 0 0 0;z-index:3;cursor:pointer}
+.bs-vend{position:absolute;inset:0;z-index:5;display:flex;align-items:flex-end;padding:0 24px 34px;background:linear-gradient(180deg,rgba(4,18,13,.2),rgba(4,18,13,.92) 65%);animation:bsFade .3s ease}
+.bs-vend[hidden]{display:none}
+.bs-vend .bs-cta{width:100%}
+.bs-video{object-fit:contain!important}
+.bs-vbar{display:none}
+.bs-vtop{top:auto;bottom:calc(14px + env(safe-area-inset-bottom,0px));right:14px}
+.bs-vtop button{background:rgba(0,0,0,.55)}
