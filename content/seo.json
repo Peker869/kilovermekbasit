@@ -1,0 +1,190 @@
+{
+ "index": {
+  "title": "Kilo Vermek Basit | 4 Alışkanlık, Mezura, Haftalık Takip",
+  "description": "Kilo vermek için dört basit alışkanlık, bir mezura ve haftada bir yazdığın ölçü. Menüler, egzersiz planı, ücretsiz hesaplayıcılar ve randevu."
+ },
+ "aliskanliklar": {
+  "title": "Kilo Vermek İçin 4 Basit Alışkanlık | Kilo Vermek Basit",
+  "description": "Tabak, içecek, yürüyüş ve uyku: kilo vermeyi kolaylaştıran dört alışkanlık. Hepsini birden değil, birini seçip iki hafta uygula."
+ },
+ "basari-hikayeleri": {
+  "title": "Başarı Hikayeleri | Kilo Vermek Basit",
+  "description": "Programı kullananların, kendi izinleriyle paylaştığı deneyimler. Beklentini gerçekçi tutmak için sonuçların kişiden kişiye değiştiğini unutma."
+ },
+ "blog": {
+  "title": "Beslenme ve Alışkanlık Yazıları | Kilo Vermek Basit Blog",
+  "description": "Beslenme, hareket ve alışkanlıklar üzerine kısa, sade yazılar. Kilo vermeye yardımcı pratik fikirler."
+ },
+ "egzersiz": {
+  "title": "Ekipmansız 4 Haftalık Egzersiz Planı | Kilo Vermek Basit",
+  "description": "Ağırlıklı olarak yürüyüşe dayanan, ekipman gerektirmeyen dört haftalık plan. İkinci haftadan itibaren 10–20 dakikalık gövde hareketleri."
+ },
+ "gizlilik": {
+  "title": "Gizlilik ve KVKK | Kilo Vermek Basit",
+  "description": "Hangi bilgilerin neden alındığı, nerede saklandığı ve KVKK kapsamındaki haklarının neler olduğu."
+ },
+ "hakkimda": {
+  "title": "Hakkımda | Sağlıklı Yaşam Uzmanı | Kilo Vermek Basit",
+  "description": "Bu sitenin arkasındaki fikir ve çalışma şekli: diyet listesi yerine alışkanlık, ölçüm ve düzenli takip."
+ },
+ "hesaplayici": {
+  "title": "Günlük Protein ve Su İhtiyacı Hesaplayıcı | Kilo Vermek Basit",
+  "description": "Kilonu ve hareket düzenini yaz, günlük tahmini protein ve su aralığını gör. Ücretsiz ve kayıt gerektirmez."
+ },
+ "iletisim": {
+  "title": "Randevu Talebi | Kilo Vermek Basit",
+  "description": "Adını ve telefon ya da e-postanı bırak, sana ben ulaşırım. İlk görüşme ücretsiz; saat konuşunca netleşir."
+ },
+ "kalori": {
+  "title": "Günlük Kalori İhtiyacı Hesaplayıcı | Kilo Vermek Basit",
+  "description": "Yaş, boy, kilo ve hareket düzenine göre tahmini günlük enerji ihtiyacını ve kilo vermek için makul bir aralığı hesapla."
+ },
+ "menu7": {
+  "title": "7 Günlük Diyet Menüleri | Kilo Vermek Basit",
+  "description": "Tanıdık yemeklerle hazırlanmış üç seçenek: standart, vejetaryen ve hafif menü; her biri bir haftalık. Porsiyonu kendine göre ayarla."
+ },
+ "motivasyon": {
+  "title": "Günün Notu ve Motivasyon | Kilo Vermek Basit",
+  "description": "Bugün için kısa bir not yaz. Notun yalnızca kendi tarayıcında saklanır, kimseyle paylaşılmaz."
+ },
+ "nasil-yapilir": {
+  "title": "Bel Çevresi Nasıl Ölçülür? | Kilo Vermek Basit",
+  "description": "Bel çevresini aynı yerden ve aynı şekilde ölçmenin adımları. Haftada bir ölç, değişimi kendi rakamlarından oku."
+ },
+ "ofis-seyahat": {
+  "title": "Ofiste ve Seyahatte Beslenme Düzeni | Kilo Vermek Basit",
+  "description": "Masa başı ya da yolda geçen günlerde düzenini korumak için birkaç küçük hazırlık. Mükemmel olmak gerekmez."
+ },
+ "olc": {
+  "title": "Bel/Boy Oranı ve VKİ Hesaplama | Kilo Vermek Basit",
+  "description": "Boyunu, kilonu ve belini yaz; vücut kitle indeksi ve bel/boy oranını gör. Bel/boy oranı karın bölgesi için daha iyi bir ipucu verir."
+ },
+ "ornek-gun": {
+  "title": "Örnek Bir Gün: Kahvaltı, Öğle, Akşam | Kilo Vermek Basit",
+  "description": "Tanıdık yemeklerden oluşan örnek bir gün. Porsiyonlar kişiye göre değişir, burada yalnızca fikir veriyoruz."
+ },
+ "paketler": {
+  "title": "Hizmet Paketleri ve Fiyatlar | Kilo Vermek Basit",
+  "description": "Üç seçenek, ilki ücretsiz. Önce hedefini ve düzenini konuşuruz, sana hangi programın uyduğuna birlikte bakarız."
+ },
+ "profil": {
+  "title": "Burç ve Element Profili | Kilo Vermek Basit",
+  "description": "Doğum tarihinden elementini (ateş, toprak, hava, su) bul; beslenme, hareket ve motivasyon fikirleri gör. Eğlence amaçlıdır, bilimsel test değildir."
+ },
+ "ramazan": {
+  "title": "Ramazanda ve Bayramda Dengeli Beslenme | Kilo Vermek Basit",
+  "description": "Oruç döneminde iftar ve sahurda dengeyi korumanın genel önerileri. Amaç kilo vermekten çok düzeni bozmamak."
+ },
+ "rehber": {
+  "title": "Ücretsiz 7 Günlük Başlangıç Rehberi | Kilo Vermek Basit",
+  "description": "Her gün tek bir iş: yedi günün sonunda elinde bir başlangıç düzeni olsun. Rehberi sana göndermem için iletişim bilgini bırak."
+ },
+ "sss": {
+  "title": "Sık Sorulan Sorular | Kilo Vermek Basit",
+  "description": "Siteyi kullanmak ücretli mi, verilerim nerede saklanıyor, bel çevresini nasıl ölçerim? Sık sorulan soruların yanıtları."
+ },
+ "takip": {
+  "title": "Su, Adım ve Bel Çevresi Takibi | Kilo Vermek Basit",
+  "description": "Günlük su ve adımını işaretle, haftada bir bel çevreni yaz. Grafik ve tablo ile ilerlemeni gör. Kayıtlar yalnızca tarayıcında saklanır."
+ },
+ "tarifler": {
+  "title": "Kolay ve Hafif 10 Tarif | Kilo Vermek Basit",
+  "description": "Çoğu yarım saatten kısa süren on sade tarif. Porsiyonu kendi ihtiyacına göre ayarla."
+ },
+ "test": {
+  "title": "Nereden Başlamalıyım? Kısa Test | Kilo Vermek Basit",
+  "description": "Beş soruda ilk haftan için bir alışkanlık, bir menü ve bir egzersiz önerisi al. Cevapların yalnızca tarayıcında kalır."
+ },
+ "en": {
+  "title": "Simple Weight Loss with 4 Habits | Kilo Vermek Basit",
+  "description": "Lose weight with four simple habits, a tape measure and one number a week. Menus, exercise plan, free calculators and an appointment. English site."
+ },
+ "en-about": {
+  "title": "About | Wellness Specialist | Kilo Vermek Basit",
+  "description": "The idea behind this site: habits, measuring and steady tracking instead of a diet list."
+ },
+ "en-blog": {
+  "title": "Nutrition and Habit Articles | Kilo Vermek Basit Blog",
+  "description": "Short, plain articles on food, movement and habits that make weight loss easier."
+ },
+ "en-calculator": {
+  "title": "Daily Protein and Water Calculator | Kilo Vermek Basit",
+  "description": "Enter your weight and activity level to see an estimated daily range for protein and water. Free, no sign-up."
+ },
+ "en-calories": {
+  "title": "Daily Calorie Needs Calculator | Kilo Vermek Basit",
+  "description": "Estimate your daily energy needs and a reasonable range for weight loss from your age, height, weight and activity."
+ },
+ "en-contact": {
+  "title": "Book a Free Call | Kilo Vermek Basit",
+  "description": "Leave your name and a phone number or e-mail and I will get in touch. The first call is free and the time is agreed when we talk."
+ },
+ "en-example-day": {
+  "title": "An Example Day of Eating | Kilo Vermek Basit",
+  "description": "A sample day built from familiar dishes. Portions vary from person to person; this is only for ideas."
+ },
+ "en-exercise": {
+  "title": "4-Week No-Equipment Exercise Plan | Kilo Vermek Basit",
+  "description": "A four-week plan built mostly on walking, with no equipment. From week two, add 10–20 minutes of simple body movements."
+ },
+ "en-faq": {
+  "title": "Frequently Asked Questions | Kilo Vermek Basit",
+  "description": "Is the site free, where is my data stored, how do I measure my waist? Answers to common questions."
+ },
+ "en-guide": {
+  "title": "Free 7-Day Starter Guide | Kilo Vermek Basit",
+  "description": "One small task each day, so you finish the week with a starter routine. Leave your contact details and I will send the guide."
+ },
+ "en-habits": {
+  "title": "4 Simple Habits for Weight Loss | Kilo Vermek Basit",
+  "description": "Plate, drinks, walking and sleep: four habits that make weight loss easier. Pick one and keep it for two weeks before adding the next."
+ },
+ "en-how-it-works": {
+  "title": "How to Measure Your Waist | Kilo Vermek Basit",
+  "description": "Steps for measuring your waist at the same place and in the same way. Measure once a week and read the change from your own numbers."
+ },
+ "en-measure": {
+  "title": "Waist-to-Height Ratio and BMI Calculator | Kilo Vermek Basit",
+  "description": "Enter your height, weight and waist to see your BMI and waist-to-height ratio, a better clue for belly fat than BMI alone."
+ },
+ "en-menus": {
+  "title": "7-Day Diet Menus | Kilo Vermek Basit",
+  "description": "Three menu options, one week each, built from familiar dishes: standard, vegetarian and light. Adjust portions to your own needs."
+ },
+ "en-motivation": {
+  "title": "Note of the Day and Motivation | Kilo Vermek Basit",
+  "description": "Write a short note for today. Your note stays in your own browser and is not shared with anyone."
+ },
+ "en-office-travel": {
+  "title": "Eating Well at Work and Travelling | Kilo Vermek Basit",
+  "description": "A few small preparations to keep your routine on desk-bound days and on the road. You do not need to be perfect."
+ },
+ "en-packages": {
+  "title": "Programs and Prices | Kilo Vermek Basit",
+  "description": "Three options, the first one free. We talk about your goal and routine first, then decide together which program fits you."
+ },
+ "en-profile": {
+  "title": "Star Sign and Element Profile | Kilo Vermek Basit",
+  "description": "Find your element (fire, earth, air, water) from your date of birth and see ideas for food, movement and motivation. For fun, not a scientific test."
+ },
+ "en-quiz": {
+  "title": "Where Should I Start? A Short Quiz | Kilo Vermek Basit",
+  "description": "Answer five questions and get one habit, one menu and one exercise suggestion for your first week. Answers stay in your browser."
+ },
+ "en-ramadan": {
+  "title": "Balanced Eating in Ramadan and Bayram | Kilo Vermek Basit",
+  "description": "General tips for keeping balance at iftar and suhoor. The goal is less about losing weight and more about not losing your routine."
+ },
+ "en-recipes": {
+  "title": "10 Easy, Light Recipes | Kilo Vermek Basit",
+  "description": "Ten simple recipes, most under thirty minutes. Adjust the portion to your own needs."
+ },
+ "en-stories": {
+  "title": "Success Stories | Kilo Vermek Basit",
+  "description": "Experiences shared with the permission of the people who wrote them. Results differ from person to person."
+ },
+ "en-tracking": {
+  "title": "Water, Steps and Waist Tracker | Kilo Vermek Basit",
+  "description": "Tick off your water and steps each day and log your waist once a week. See progress in a chart and table. Entries stay in your browser."
+ }
+}

@@ -1,0 +1,97 @@
+/* Blog: hikâye (story) görünümü + dergi tarzı kartlar. İyileştirme katmanıdır; JS yoksa eski liste çalışır. */
+.bs-on h1.pt{font-size:clamp(44px,8vw,96px);line-height:.98;letter-spacing:-.035em;margin-bottom:14px;
+  background:linear-gradient(100deg,var(--ink) 0%,var(--accent) 55%,var(--ink) 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:bsShine 9s ease-in-out infinite alternate}
+@keyframes bsShine{to{background-position:100% 0}}
+.bs-on>.section-intro{max-width:52ch}
+.bs-tape{position:relative;height:34px;margin:26px 0 8px;overflow:hidden;border-radius:8px;background:var(--accent);color:var(--accent-ink);-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.bs-tape i{position:absolute;inset:0 auto 0 0;width:200%;background:
+  repeating-linear-gradient(90deg,currentColor 0 2px,transparent 2px 12px) 0 100%/100% 10px no-repeat,
+  repeating-linear-gradient(90deg,currentColor 0 2px,transparent 2px 60px) 0 100%/100% 20px no-repeat;animation:bsTape 26s linear infinite}
+@keyframes bsTape{to{transform:translateX(-50%)}}
+.bs-tape b{position:absolute;left:14px;top:5px;font:600 12px/1 var(--font-body);letter-spacing:.14em;text-transform:uppercase}
+
+.bs-label{margin:30px 0 12px;font:600 13px/1 var(--font-body);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.bs-rail{display:flex;gap:18px;overflow-x:auto;padding:6px 4px 14px;margin:0 -4px;scroll-snap-type:x proximity;scrollbar-width:thin}
+.bs-rail button{all:unset;box-sizing:border-box;flex:0 0 auto;width:92px;text-align:center;cursor:pointer;scroll-snap-align:start;border-radius:14px}
+.bs-rail button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.bs-ring{display:block;width:84px;height:84px;margin:0 auto 8px;border-radius:50%;padding:3px;background:conic-gradient(from 0deg,var(--accent),#7be0b5,#f5c84c,var(--accent));animation:bsSpin 7s linear infinite;transition:transform .25s}
+.bs-rail button:hover .bs-ring{transform:scale(1.06)}
+.bs-ring span{display:block;width:100%;height:100%;border-radius:50%;border:3px solid var(--bg);background-size:cover;background-position:center;animation:bsSpinBack 7s linear infinite}
+@keyframes bsSpin{to{transform:rotate(360deg)}}
+@keyframes bsSpinBack{to{transform:rotate(-360deg)}}
+.bs-rail button:hover .bs-ring{animation-play-state:running}
+.bs-cap{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font:500 12.5px/1.3 var(--font-body);color:var(--ink)}
+
+.bs-on .posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:20px}
+.bs-on .post{padding:0;border:1px solid var(--line);border-radius:22px;background:var(--surface);overflow:hidden;display:flex;flex-direction:column;
+  box-shadow:var(--shadow);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s;opacity:0;transform:translateY(22px)}
+.bs-on .post.in{opacity:1;transform:none;transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.bs-on .post.in:hover{transform:translateY(-6px);box-shadow:0 28px 50px -24px rgba(12,38,30,.5)}
+.bs-on .post:first-child{grid-column:span 2}
+.bs-media{all:unset;box-sizing:border-box;position:relative;display:block;width:100%;height:200px;cursor:pointer;overflow:hidden;background:var(--accent)}
+.bs-on .post:first-child .bs-media{height:320px}
+.bs-media:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.bs-media>span.bg{position:absolute;inset:0;background-size:cover;background-position:var(--pos,center);transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.post:hover .bs-media>span.bg{transform:scale(1.07)}
+.bs-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,24,18,0) 45%,rgba(6,24,18,.68))}
+.bs-play{position:absolute;left:16px;bottom:16px;z-index:1;display:inline-flex;align-items:center;gap:9px;padding:9px 16px 9px 10px;border-radius:99px;background:rgba(255,255,255,.95);color:#0c261e;font:600 14px/1 var(--font-body);box-shadow:0 8px 20px -8px rgba(0,0,0,.5)}
+.bs-play svg{width:26px;height:26px;border-radius:50%;background:var(--accent);padding:7px 6px 7px 8px;box-sizing:border-box;fill:#fff;transition:transform .25s}
+.post:hover .bs-play svg{transform:scale(1.12)}
+.bs-badge{position:absolute;right:14px;top:14px;z-index:1;padding:6px 11px;border-radius:99px;background:rgba(6,24,18,.55);backdrop-filter:blur(6px);color:#fff;font:600 11.5px/1 var(--font-body);letter-spacing:.1em;text-transform:uppercase}
+.bs-on .post .meta,.bs-on .post h3,.bs-on .post>p,.bs-on .post details{margin-left:22px;margin-right:22px}
+.bs-on .post .meta{display:none}.bs-on .post h3{margin-top:18px}
+.bs-on .post h3{font-size:clamp(20px,2.2vw,26px);line-height:1.15}
+.bs-on .post:first-child h3{font-size:clamp(26px,3.4vw,38px)}
+.bs-on .post details{margin-bottom:20px;margin-top:auto;padding-top:6px}
+.bs-on .post>p{margin-bottom:6px}
+
+/* ---- Hikâye görüntüleyici ---- */
+.bs-ov{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;background:rgba(4,14,10,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);animation:bsFade .25s ease}
+@keyframes bsFade{from{opacity:0}}
+.bs-stage{position:relative;height:min(92vh,800px);aspect-ratio:9/16;max-width:100vw;border-radius:26px;overflow:hidden;background:#0a2a20;color:#fff;box-shadow:0 40px 90px -20px rgba(0,0,0,.7);user-select:none;-webkit-user-select:none;touch-action:pan-y;animation:bsPop .35s cubic-bezier(.2,.9,.3,1.1)}
+@keyframes bsPop{from{transform:scale(.92);opacity:0}}
+.bs-bg{position:absolute;inset:0;background-size:cover;background-position:var(--pos,center);animation:bsKen 14s ease-out forwards;transform-origin:var(--ko,50% 50%)}
+@keyframes bsKen{from{transform:scale(1.02)}to{transform:scale(1.22)}}
+.bs-grad{position:absolute;inset:0;overflow:hidden;background:radial-gradient(120% 70% at 20% 0%,rgba(123,224,181,.25),transparent 60%),radial-gradient(100% 60% at 90% 100%,rgba(245,200,76,.22),transparent 60%),linear-gradient(160deg,#0d5c45,#06241b)}
+.bs-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,16,12,.55) 0,rgba(4,16,12,.1) 24%,rgba(4,16,12,.55) 55%,rgba(4,16,12,.94) 100%)}
+.bs-bars{position:absolute;left:14px;right:14px;top:12px;display:flex;gap:5px;z-index:4}
+.bs-bars i{flex:1;height:3.5px;border-radius:3px;background:rgba(255,255,255,.3);overflow:hidden}
+.bs-bars i b{display:block;height:100%;background:#fff;transform:scaleX(0);transform-origin:left}
+.bs-top{position:absolute;left:16px;right:12px;top:26px;z-index:4;display:flex;align-items:center;gap:10px;font:600 14px/1.2 var(--font-body,system-ui)}
+.bs-top .lg{width:30px;height:30px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:0 0 auto}
+.bs-top .lg i{display:block;width:16px;height:7px;border-radius:2px;background:repeating-linear-gradient(90deg,#0d5c45 0 2px,transparent 2px 4px)}
+.bs-top .nm{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bs-top button{all:unset;cursor:pointer;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-size:22px;background:rgba(255,255,255,.14);flex:0 0 auto}
+.bs-top button:hover{background:rgba(255,255,255,.26)}
+.bs-top button:focus-visible,.bs-cta a:focus-visible,.bs-cta button:focus-visible{outline:3px solid #7be0b5;outline-offset:2px}
+.bs-hit{all:unset;position:absolute;z-index:3;cursor:pointer;top:80px;bottom:0}
+.bs-hit.l{left:0;width:34%}.bs-hit.r{right:0;width:66%}
+.bs-body{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:0 26px 34px;display:flex;flex-direction:column;gap:14px}
+.bs-body{pointer-events:none}.bs-cta{pointer-events:auto}.bs-body>*{animation:bsUp .6s cubic-bezier(.2,.8,.2,1) both}
+.bs-body>*:nth-child(2){animation-delay:.08s}.bs-body>*:nth-child(3){animation-delay:.16s}.bs-body>*:nth-child(4){animation-delay:.24s}
+@keyframes bsUp{from{opacity:0;transform:translateY(26px)}}
+.bs-chip{align-self:flex-start;padding:7px 13px;border-radius:99px;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);font:600 12px/1 var(--font-body,system-ui);letter-spacing:.12em;text-transform:uppercase}
+.bs-num{font:800 84px/.85 var(--font-display,system-ui);letter-spacing:-.04em;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.85)}
+.bs-h{margin:0;font:800 clamp(30px,5.2vh,42px)/1.05 var(--font-display,system-ui);letter-spacing:-.025em;text-wrap:balance}
+.bs-t{margin:0;font:700 clamp(22px,3.7vh,29px)/1.25 var(--font-display,system-ui);letter-spacing:-.01em;text-wrap:pretty}
+.bs-s{margin:0;font:400 16px/1.5 var(--font-body,system-ui);color:rgba(255,255,255,.85)}
+.bs-hint{margin:2px 0 0;font:500 13px/1 var(--font-body,system-ui);color:rgba(255,255,255,.65)}
+.bs-cta{display:flex;flex-direction:column;gap:10px;margin-top:6px}
+.bs-cta a,.bs-cta button{all:unset;box-sizing:border-box;cursor:pointer;text-align:center;padding:15px 18px;border-radius:14px;font:700 16px/1.1 var(--font-body,system-ui);background:rgba(255,255,255,.14);color:#fff;transition:transform .2s,background .2s}
+.bs-cta a.pri{background:#fff;color:#0d5c45}
+.bs-cta a:hover,.bs-cta button:hover{transform:translateY(-2px);background:rgba(255,255,255,.26)}.bs-cta a.pri:hover{background:#eaf6ef}
+.bs-dis{margin:2px 0 0;font:400 11.5px/1.4 var(--font-body,system-ui);color:rgba(255,255,255,.55)}
+.bs-pause{position:absolute;z-index:4;right:16px;bottom:16px;font:600 11px/1 var(--font-body,system-ui);letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;border-radius:99px;background:rgba(0,0,0,.45);opacity:0;transition:opacity .2s}
+.bs-stage.paused .bs-pause{opacity:1}
+.bs-arrow{all:unset;position:fixed;top:50%;width:46px;height:46px;margin-top:-23px;border-radius:50%;display:grid;place-items:center;font-size:24px;color:#fff;background:rgba(255,255,255,.14);cursor:pointer;z-index:10000}
+.bs-arrow:hover{background:rgba(255,255,255,.28)}.bs-arrow.l{left:max(16px,calc(50% - 300px))}.bs-arrow.r{right:max(16px,calc(50% - 300px))}
+@media (max-width:760px){
+  .bs-on .posts{grid-template-columns:1fr;gap:18px}.bs-on .post:first-child{grid-column:auto}
+  .bs-on .post:first-child .bs-media{height:240px}
+  .bs-stage{height:100dvh;width:100vw;aspect-ratio:auto;border-radius:0;max-width:none}
+  .bs-arrow{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .bs-on h1.pt,.bs-tape i,.bs-ring,.bs-ring span,.bs-bg,.bs-body>*,.bs-stage{animation:none!important}
+  .bs-on .post{opacity:1;transform:none}.bs-media>span.bg{transition:none}
+}

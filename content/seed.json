@@ -1,0 +1,115 @@
+{
+ "packages": [
+  {
+   "slug": "tanisma-gorusmesi",
+   "name": "Tanışma görüşmesi",
+   "duration_weeks": null,
+   "summary": "Yaklaşık yarım saatlik ilk görüşme. Hedefini, şimdiki beslenme ve hareket düzenini, merak ettiklerini konuşuruz.",
+   "features": [
+    "Hedefini ve günlük düzenini konuşuruz",
+    "Sorularını yanıtlarım",
+    "Hangi programın sana uyduğuna karar veririz"
+   ],
+   "is_free": 1,
+   "price_note": "Ücretsiz",
+   "position": 0
+  },
+  {
+   "slug": "baslangic-programi",
+   "name": "Başlangıç programı",
+   "duration_weeks": 4,
+   "summary": "Düzen kurmaya yeni başlayanlar için dört haftalık beslenme ve hareket planı.",
+   "features": [
+    "Başlangıç ölçümü: bel, kilo, boy",
+    "Beslenme ve hareket planı",
+    "Haftada bir ölçüm değerlendirmesi",
+    "4. haftanın sonunda ölçümlerin karşılaştırılması"
+   ],
+   "is_free": 0,
+   "price_note": "2.000 TL",
+   "position": 1
+  },
+  {
+   "slug": "kapsamli-takip-programi",
+   "name": "Kapsamlı takip programı",
+   "duration_weeks": 12,
+   "summary": "Daha uzun süren ve daha sık takip edilen program.",
+   "features": [
+    "Başlangıç ölçümü ve hedef belirleme",
+    "Planın iki haftada bir güncellenmesi",
+    "Haftalık ölçüm ve değerlendirme",
+    "Hafta içi mesajla destek",
+    "Menü ve tarif önerileri"
+   ],
+   "is_free": 0,
+   "price_note": "5.000 TL",
+   "position": 2
+  }
+ ],
+ "posts": [
+  {
+   "slug": "sekerli-icecekleri-uc-adimda-azaltmak",
+   "title": "Şekerli içecekleri üç adımda azaltmak",
+   "summary": "Günde bir kutu gazlı içecek haftada yaklaşık bin kalori eder. Üç adımda azaltabilirsin.",
+   "body_html": "<p>Hepsini bir günde bırakmak zor olabilir. Önce miktarı yarıya indir: bir kutu yerine yarım kutu ya da küçük bir bardak.</p><p>İkinci adımda sade sodaya geç, içine limon ya da nane at. Birçok kişi için asıl alışkanlık gazın verdiği his ve soda bunu karşılıyor.</p><p>Çayda şekeri her hafta biraz azalt. Buzdolabında soğuk su hazır dursun, elinin altındaki şey içilir.</p>",
+   "reading_minutes": 3,
+   "position": 0
+  },
+  {
+   "slug": "tarti-mi-mezura-mi",
+   "title": "Tartı mı, mezura mı?",
+   "summary": "Tartı günden güne oynar, bel çevresi daha yavaş değişir. İkisini haftada bir, yan yana yaz.",
+   "body_html": "<p>Kilo gün içinde su, tuz ve yemek miktarına göre bir iki kilo oynayabilir. Bu yüzden tek bir günün tartısı seni yanıltabilir.</p><p>Bel çevresi karın bölgesindeki yağı daha iyi gösterir. Haftada bir, aynı gün ve aynı saatte, göbek deliği hizasından ölç.</p><p>Kilon sabitken belin inceliyorsa kas kazanıp yağ kaybediyor olabilirsin. İki ölçüyü yan yana yazınca ne olduğunu daha net görürsün.</p>",
+   "reading_minutes": 3,
+   "position": 1
+  },
+  {
+   "slug": "aksam-atistirmasini-azaltmak-icin-bes-ipucu",
+   "title": "Akşam atıştırmasını azaltmak için beş ipucu",
+   "summary": "Akşam mutfağa gitme isteği çoğu zaman acıkmaktan çok alışkanlıktan gelir. Beş şey denenebilir.",
+   "body_html": "<p>Öğle yemeğinde yeterli protein ve sebze ye; akşama aç girmek atıştırmayı büyütür.</p><p>Akşam yemeğini tabağa mutfakta koy, tencereyi masaya getirme.</p><p>Yemekten sonra dişlerini fırçala; ağızdaki temiz his yeme isteğini azaltır.</p><p>Canın bir şey çektiğinde on dakika bekle ve bir bardak su ya da şekersiz çay iç.</p><p>Ekran karşısında yemeyi bırak; ne kadar yediğini fark etmek kolaylaşır.</p>",
+   "reading_minutes": 4,
+   "position": 2
+  },
+  {
+   "slug": "yuruyuse-baslamak-icin-uc-kural",
+   "title": "Yürüyüşe başlamak için üç kural",
+   "summary": "Spor ayakkabını kapının önüne koy ve ilk haftada sadece gün sayısını hedefle.",
+   "body_html": "<p>Kural bir: süreyi değil, yürüdüğün gün sayısını say. On dakika da sayılır.</p><p>Kural iki: ayakkabıyı, giysiyi akşamdan hazırla. Karar vermek zorunda kalma.</p><p>Kural üç: yanına bir arkadaş, bir podcast ya da müzik al. Zaman daha hızlı geçer, ertesi gün tekrar çıkmak kolaylaşır.</p>",
+   "reading_minutes": 3,
+   "position": 3
+  },
+  {
+   "slug": "hafta-sonu-disarida-yemek",
+   "title": "Hafta sonu dışarıda yemek",
+   "summary": "Hafta sonu dışarıda yemek planı bozmak zorunda değil. Gitmeden önce üç şey yeter.",
+   "body_html": "<p>Gideceğin yerin menüsüne önceden bak ve ne alacağına evde karar ver.</p><p>Porsiyonu paylaş ya da yarım sipariş et. Yanında salata ve su iste.</p><p>Pazartesiyi ceza gününe çevirme. Sonraki öğünde normal planına dön, günün geri kalanını telafi etmeye çalışma.</p>",
+   "reading_minutes": 4,
+   "position": 4
+  },
+  {
+   "slug": "et-yemeden-doyurucu-ogun-nasil-kurulur",
+   "title": "Et yemeden doyurucu öğün nasıl kurulur?",
+   "summary": "Etsiz bir öğünde doyuruculuk protein, lif ve yağın birlikte olmasından gelir.",
+   "body_html": "<p>Bir baklagil seç: mercimek, nohut ya da fasulye. Yanına bulgur ya da tam buğday ekmek ekle.</p><p>Yumurta, yoğurt ya da peynir proteini tamamlar. Yarım tabağı sebze yap.</p><p>Bir yemek kaşığı zeytinyağı ya da bir avuç ceviz yeter. Yağı fazla kaçırma.</p>",
+   "reading_minutes": 4,
+   "position": 5
+  },
+  {
+   "slug": "ramazanda-dengeyi-korumak",
+   "title": "Ramazanda dengeyi korumak",
+   "summary": "Oruçta öğün sayısı azalır ama tabağı iki kat doldurmak çözüm değil.",
+   "body_html": "<p>Sahurda yumurta, peynir, yulaf gibi uzun süre doyuran şeyler ye.</p><p>İftarda önce su ve çorba, ana yemeği yarım saat sonra al.</p><p>Ayrıntılar için <a href=\"ramazan.html\"><b>Ramazan ve bayram</b></a> sayfasına bak.</p>",
+   "reading_minutes": 3,
+   "position": 6
+  },
+  {
+   "slug": "masa-basi-calisanlar-icin-kucuk-hareketler",
+   "title": "Masa başı çalışanlar için küçük hareketler",
+   "summary": "Günün büyük kısmı oturarak geçiyorsa, ayrı bir spora vakit bulmak zor olabilir. Küçük molalar toplam hareketi artırır.",
+   "body_html": "<p>Saatte bir kalk, iki üç dakika yürü ya da esne.</p><p>Telefon görüşmelerini ayakta yap.</p><p>Öğle arasında on dakika dışarı çık.</p><p>Daha fazlası için <a href=\"ofis-seyahat.html\"><b>Ofiste ve seyahatte</b></a> sayfasına bak.</p>",
+   "reading_minutes": 4,
+   "position": 7
+  }
+ ]
+}
