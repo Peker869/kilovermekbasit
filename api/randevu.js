@@ -1,5 +1,5 @@
 // Herkese açık randevu talebi: iletişim formu burayı çağırır.
-// Herkese açık randevu talebi: iletişim formu burayı çağırır.
+
 import { q, allow } from '../lib/db.js';
 import { send, readJson, sameOrigin, ipHash, validContact, isoDate } from '../lib/util.js';
 
@@ -69,7 +69,7 @@ export default async function handler(req, res) {
   if (errors.length) return send(res, 400, { error: errors.join(' ') });
 
   try {
-    if (!(await allow('randevu:' + ipHash(req), 5, 3600))) {
+    if (!(await allow('randevu:' + ipHash(req), 20, 3600))) {
       return send(res, 429, { error: 'Kısa sürede çok fazla talep. Daha sonra tekrar dene.' });
     }
 
@@ -97,7 +97,7 @@ export default async function handler(req, res) {
         await sendEmailJs(CUSTOMER_TEMPLATE_ID, params);
       }
     } catch (mailErr) {
-      console.error(mailErr);
+      console.error('MAIL_ERR:', mailErr);
     }
 
     return send(res, 200, { ok: true, id: Number(rows[0].id) });
