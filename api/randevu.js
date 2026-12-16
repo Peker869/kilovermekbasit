@@ -44,13 +44,14 @@ export default async function handler(req, res) {
   if (date && !isoDate(date)) errors.push('Tarih geçersiz.');
   if (errors.length) return send(res, 400, { error: errors.join(' ') });
 
-  try {
-    if (!(await allow('randevu:' + ipHash(req), 5, 3600))) return send(res, 429, { error: 'Kısa sürede çok fazla talep. Daha sonra tekrar dene.' });
-    const now = new Date().toISOString();
-    const rows = await q(
-      `INSERT INTO appointments(name,contact,preferred_date,preferred_slot,package,goal,lang,kvkk_consent_at,created_at,updated_at) VALUES (?,?,?,?,?,?,?,?,?,?) RETURNING id`,
-      [name, contact, date || null, slot, pkg, goal, b.lang === 'en' ? 'en' : 'tr', now, now, now]
-    );
+   try {
+  await sendEmailJs(process.env.EMAILJS_TEMPLATE_ID, params);
+  if (isEmail) {
+    await sendEmailJs('template_7ncpfx7', params);
+  }
+} catch (mailErr) {
+  console.error('MAIL_ERR:', mailErr);
+}
 
     const isEmail = EMAIL_RE.test(contact);
     const params = {
