@@ -33,7 +33,7 @@
  },
  "iletisim": {
   "title": "Randevu Talebi | Kilo Vermek Basit",
-  "description": "Adını ve telefon ya da e-postanı bırak, sana ben ulaşırım. İlk görüşme ücretsiz; saat konuşunca netleşir."
+  "description": "Adını ve telefon ya da e-postanı bırak, sana ben ulaşırım. Saat konuşunca netleşir."
  },
  "kalori": {
   "title": "Günlük Kalori İhtiyacı Hesaplayıcı | Kilo Vermek Basit",
@@ -116,7 +116,7 @@
   "description": "Estimate your daily energy needs and a reasonable range for weight loss from your age, height, weight and activity."
  },
  "en-contact": {
-  "title": "Book a Free Call | Kilo Vermek Basit",
+  "title": "Book a Call | Kilo Vermek Basit",
   "description": "Leave your name and a phone number or e-mail and I will get in touch. The first call is free and the time is agreed when we talk."
  },
  "en-example-day": {
