@@ -186,5 +186,21 @@
  "en-tracking": {
   "title": "Water, Steps and Waist Tracker | Kilo Vermek Basit",
   "description": "Tick off your water and steps each day and log your waist once a week. See progress in a chart and table. Entries stay in your browser."
+ },
+ "hedef": {
+  "title": "Hedef Kilo ve Süre Hesaplayıcı | Kilo Vermek Basit",
+  "description": "Şimdiki kilonu ve hedefini yaz, haftalık makul hıza göre tahmini süreyi ve tarihi gör. Kayıt gerektirmeyen, ücretsiz hesaplayıcı."
+ },
+ "adim": {
+  "title": "Günlük Adım Planı Hesaplayıcı | Kilo Vermek Basit",
+  "description": "Şimdiki günlük adımını ve hedefini yaz, hafta hafta artan yumuşak bir yürüyüş planı al. Süre ve mesafe tahmini dahil."
+ },
+ "en-goal": {
+  "title": "Goal Weight and Time Calculator | Kilo Vermek Basit",
+  "description": "Enter your current and goal weight and see an estimated time and date at a steady weekly pace. Free calculator, no sign-up needed."
+ },
+ "en-steps": {
+  "title": "Daily Step Plan Calculator | Kilo Vermek Basit",
+  "description": "Enter your current daily steps and your goal, and get a gentle week-by-week walking plan with time and distance estimates."
  }
 }

@@ -35,3 +35,18 @@ test('hreflang karşılıklı, sitemap ve robots doğru', async () => {
   const rb = await (await fetch(base + '/robots.txt')).text();
   assert.match(rb, /Disallow: \/admin/); assert.match(rb, /Sitemap: https:\/\/[^\s]+\/sitemap\.xml/);
 });
+
+test('yeni araç sayfaları, blog yapılandırılmış verisi ve video sitemap', async () => {
+  const sm = await (await fetch(base + '/sitemap.xml')).text();
+  for (const s of ['hedef', 'adim', 'en-goal', 'en-steps']) assert.match(sm, new RegExp('<loc>[^<]+/' + s + '</loc>'));
+  assert.match(sm, /<video:video>/);
+  const g = await (await fetch(base + '/hedef')).text();
+  assert.match(g, /hreflang="en" href="[^"]+\/en-goal"/);
+  for (const [p, n] of [['/blog', 16], ['/en-blog', 16]]) {
+    const t = await (await fetch(base + p)).text();
+    const ld = [...t.matchAll(/application\/ld\+json">(.*?)<\/script>/gs)].map((m) => JSON.parse(m[1]));
+    const nodes = ld.flatMap((x) => x['@graph'] || [x]);
+    assert.equal(nodes.filter((x) => x['@type'] === 'VideoObject').length, n, p + ' VideoObject');
+    assert.equal(nodes.find((x) => x['@type'] === 'Blog').blogPost.length, n, p + ' BlogPosting');
+  }
+});
