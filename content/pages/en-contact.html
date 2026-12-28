@@ -502,6 +502,35 @@ nav a.pill[aria-current="page"] { box-shadow: 0 0 0 3px color-mix(in srgb, var(-
   var d0 = new Date(), p = function (n) { return n < 10 ? "0" + n : "" + n; };
   var minD = d0.getFullYear() + "-" + p(d0.getMonth() + 1) + "-" + p(d0.getDate());
   $("c-d").min = minD;
+
+  var AV = null;
+  function addD(iso, n) { var d = new Date(iso + "T12:00:00"); d.setDate(d.getDate() + n); return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate()); }
+  function pad2(n) { return n < 10 ? "0" + n : "" + n; }
+  function avWhy(day) {
+    if (!AV || !day) return "";
+    if (day < addD(minD, AV.min || 0)) return "That day is too soon. Please choose a later day.";
+    if (day > addD(minD, AV.max || 90)) return "That day is too far ahead. Please choose a nearer day.";
+    if (AV.days && !AV.days[new Date(day + "T12:00:00").getDay()]) return "I am not available on that day. Please choose one of the available days.";
+    if ((AV.closed || []).indexOf(day) >= 0) return "I am not available on that day. Please choose another day.";
+    if ((AV.full || []).indexOf(day) >= 0) return "That day is fully booked. Please choose another day.";
+    return "";
+  }
+  fetch("/api/randevu").then(function (r) { return r.ok ? r.json() : null; }).then(function (a) {
+    if (!a || !a.days) return; AV = a;
+    var DN = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], SN = {'sabah': 'Morning', 'ogleden': 'Afternoon', 'aksam': 'Evening'}, SV = {'sabah': 'morning', 'ogleden': 'afternoon', 'aksam': 'evening'};
+    var inp = $("c-d"); inp.min = addD(minD, a.min || 0); inp.max = addD(minD, a.max || 90);
+    var on = [], i; for (i = 1; i <= 7; i++) if (a.days[i % 7]) on.push(DN[i % 7]);
+    var st = []; ["sabah", "ogleden", "aksam"].forEach(function (k) { if (a.slots[k]) st.push(SN[k]); });
+    var p = document.createElement("p"); p.className = "example"; p.id = "c-avail";
+    p.textContent = "Available days: " + (on.length ? on.join(", ") : "–") + ". Available times: " + (st.length ? st.join(", ") : "–") + "." + (a.note ? " " + a.note : "");
+    inp.parentNode.parentNode.insertBefore(p, inp.parentNode.nextSibling);
+    Object.keys(SV).forEach(function (k) {
+      var r = document.querySelector('input[name="t"][value="' + SV[k] + '"]'); if (!r) return;
+      if (!a.slots[k]) { r.disabled = true; r.parentNode.style.opacity = ".45"; if (r.checked) r.checked = false; }
+    });
+    if (!document.querySelector('input[name="t"]:checked')) { var f1 = document.querySelector('input[name="t"]:not(:disabled)'); if (f1) f1.checked = true; }
+    inp.addEventListener("change", function () { $("c-m").textContent = avWhy(inp.value); });
+  }).catch(function () {});
   var SLOT = { morning: "sabah saatleri uygun", afternoon: "öğleden sonra uygun", evening: "akşam saatleri uygun" };
   $("cf").addEventListener("submit", function (ev) {
     ev.preventDefault();
@@ -512,12 +541,13 @@ nav a.pill[aria-current="page"] { box-shadow: 0 0 0 3px color-mix(in srgb, var(-
     if (!c || !ok(c)) { m.textContent = "Please enter a valid phone number with country code (e.g. +44 7700 900123) or an email address."; $("c-c").focus(); return; }
     if (!$("c-k").checked) { m.textContent = "Please tick the privacy consent box to continue."; $("c-k").focus(); return; }
     if (day && day < minD) { m.textContent = "Please choose today or a later day."; $("c-d").focus(); return; }
+    var avm = avWhy(day); if (avm) { m.textContent = avm; $("c-d").focus(); return; }
     m.textContent = "Sending…"; btn.disabled = true;
     fetch("/api/randevu", { method: "POST", headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ name: n, contact: c, date: day, slot: SLOT[t], package: "Appointment request (English page)", goal: g, kvkk: true, lang: "en", website: "" }) })
       .then(function (r) { return r.json().catch(function () { return {}; }).then(function (x) { return { ok: r.ok, d: x }; }); })
       .then(function (x) {
-        if (!x.ok) { m.textContent = (x.d.error && /[a-z]/i.test(x.d.error) ? "The request could not be sent. Please try again in a moment." : "The request could not be sent. Please try again in a moment."); btn.disabled = false; return; }
+        if (!x.ok) { m.textContent = x.d && x.d.code === "unavailable" ? x.d.error : "The request could not be sent. Please try again in a moment."; btn.disabled = false; return; }
         $("c-ok-text").textContent = "Thank you, " + n + ". Your request has reached me. I will contact you on " + c + ".";
         $("c-ok").hidden = false; $("cf").hidden = true; m.textContent = "";
       })

@@ -494,6 +494,35 @@ nav a.pill[aria-current="page"] { box-shadow: 0 0 0 3px color-mix(in srgb, var(-
   function pad(n) { return n < 10 ? "0" + n : "" + n; }
   var t0 = new Date(); var minD = t0.getFullYear() + "-" + pad(t0.getMonth() + 1) + "-" + pad(t0.getDate());
   $("c-gun").min = minD;
+
+  var AV = null;
+  function addD(iso, n) { var d = new Date(iso + "T12:00:00"); d.setDate(d.getDate() + n); return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate()); }
+  function pad2(n) { return n < 10 ? "0" + n : "" + n; }
+  function avWhy(day) {
+    if (!AV || !day) return "";
+    if (day < addD(minD, AV.min || 0)) return "Bu gün için çok geç. Daha ileri bir gün seç.";
+    if (day > addD(minD, AV.max || 90)) return "Bu kadar ilerisi için randevu alınamıyor. Daha yakın bir gün seç.";
+    if (AV.days && !AV.days[new Date(day + "T12:00:00").getDay()]) return "Bu gün müsait değilim. Müsait günlerden birini seç.";
+    if ((AV.closed || []).indexOf(day) >= 0) return "Bu gün müsait değilim. Başka bir gün seç.";
+    if ((AV.full || []).indexOf(day) >= 0) return "Bu günün randevuları dolu. Başka bir gün seç.";
+    return "";
+  }
+  fetch("/api/randevu").then(function (r) { return r.ok ? r.json() : null; }).then(function (a) {
+    if (!a || !a.days) return; AV = a;
+    var DN = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'], SN = {'sabah': 'Sabah', 'ogleden': 'Öğleden sonra', 'aksam': 'Akşam'}, SV = {'sabah': 'sabah saatleri uygun', 'ogleden': 'öğleden sonra uygun', 'aksam': 'akşam saatleri uygun'};
+    var inp = $("c-gun"); inp.min = addD(minD, a.min || 0); inp.max = addD(minD, a.max || 90);
+    var on = [], i; for (i = 1; i <= 7; i++) if (a.days[i % 7]) on.push(DN[i % 7]);
+    var st = []; ["sabah", "ogleden", "aksam"].forEach(function (k) { if (a.slots[k]) st.push(SN[k]); });
+    var p = document.createElement("p"); p.className = "example"; p.id = "c-avail";
+    p.textContent = "Müsait günler: " + (on.length ? on.join(", ") : "–") + ". Müsait saatler: " + (st.length ? st.join(", ") : "–") + "." + (a.note ? " " + a.note : "");
+    inp.parentNode.parentNode.insertBefore(p, inp.parentNode.nextSibling);
+    Object.keys(SV).forEach(function (k) {
+      var r = document.querySelector('input[name="saat"][value="' + SV[k] + '"]'); if (!r) return;
+      if (!a.slots[k]) { r.disabled = true; r.parentNode.style.opacity = ".45"; if (r.checked) r.checked = false; }
+    });
+    if (!document.querySelector('input[name="saat"]:checked')) { var f1 = document.querySelector('input[name="saat"]:not(:disabled)'); if (f1) f1.checked = true; }
+    inp.addEventListener("change", function () { $("c-msg").textContent = avWhy(inp.value); });
+  }).catch(function () {});
   $("cf").addEventListener("submit", function (ev) {
     ev.preventDefault();
     var msg = $("c-msg"), btn = $("cf").querySelector('button[type="submit"]');
@@ -506,6 +535,7 @@ nav a.pill[aria-current="page"] { box-shadow: 0 0 0 3px color-mix(in srgb, var(-
     if (!$("c-kvkk").checked) { msg.textContent = "Devam etmek için gizlilik ve KVKK onay kutusunu işaretle."; $("c-kvkk").focus(); return; }
     if (!gun) { msg.textContent = "Bir gün seç."; $("c-gun").focus(); return; }
     if (gun < minD) { msg.textContent = "Geçmiş bir gün seçemezsin. Bugün ya da sonrası için bir gün seç."; $("c-gun").focus(); return; }
+    var avm = avWhy(gun); if (avm) { msg.textContent = avm; $("c-gun").focus(); return; }
     msg.textContent = "Gönderiliyor…"; btn.disabled = true;
     fetch("/api/randevu", { method: "POST", headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ name: ad, contact: ileti, date: gun, slot: saat, package: tur, goal: hedef + (not ? " | " + not : ""), kvkk: true, website: "" }) })

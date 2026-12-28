@@ -42,7 +42,7 @@ test('yeni araç sayfaları, blog yapılandırılmış verisi ve video sitemap',
   assert.match(sm, /<video:video>/);
   const g = await (await fetch(base + '/hedef')).text();
   assert.match(g, /hreflang="en" href="[^"]+\/en-goal"/);
-  for (const [p, n] of [['/blog', 16], ['/en-blog', 16]]) {
+  for (const [p, n] of [['/blog', 20], ['/en-blog', 20]]) {
     const t = await (await fetch(base + p)).text();
     const ld = [...t.matchAll(/application\/ld\+json">(.*?)<\/script>/gs)].map((m) => JSON.parse(m[1]));
     const nodes = ld.flatMap((x) => x['@graph'] || [x]);

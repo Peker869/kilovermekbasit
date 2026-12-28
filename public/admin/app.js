@@ -68,7 +68,7 @@ function showLogin(msg) {
 }
 
 /* ---------- İskelet ---------- */
-const TABS = [['randevu', 'Randevular', tabAppointments], ['paket', 'Paketler', tabPackages], ['blog', 'Blog', tabPosts], ['sayfa', 'Sayfalar', tabPages], ['gorsel', 'Görseller', tabMedia]];
+const TABS = [['randevu', 'Randevular', tabAppointments], ['paket', 'Paketler', tabPackages], ['blog', 'Blog', tabPosts], ['sayfa', 'Sayfalar', tabPages], ['gorsel', 'Görseller', tabMedia], ['video', 'Videolar', tabVideos], ['takvim', 'Takvim', tabCalendar]];
 let current = 'randevu';
 
 async function start() {
@@ -272,6 +272,79 @@ async function tabMedia(root) {
       })));
   }
   await draw();
+}
+
+/* ---------- Videolar ---------- */
+function readB64(file) { return new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = rej; r.readAsDataURL(file); }); }
+async function tabVideos(root) {
+  async function draw() {
+    const [{ items }, { items: posts }] = await Promise.all([api('videos'), api('posts')]);
+    const dl = h('datalist', { id: 'vid-titles' }, posts.map((p) => h('option', { value: p.title })));
+    const title = h('input', { type: 'text', list: 'vid-titles', placeholder: 'Yazının başlığı (listeden seç ya da aynen yaz)', 'aria-label': 'Yazı başlığı' });
+    const link = h('input', { type: 'url', placeholder: 'https://… (YouTube adresi ya da .mp4 bağlantısı)', 'aria-label': 'Video bağlantısı' });
+    const file = h('input', { type: 'file', accept: 'video/mp4,video/webm', 'aria-label': 'Video dosyası seç' });
+    const secs = h('input', { type: 'number', min: '0', max: '7200', placeholder: 'Süre (saniye, boş olabilir)', 'aria-label': 'Süre' });
+    const needTitle = () => { if (!title.value.trim()) { toast('Önce yazının başlığını yaz', true); return false; } return true; };
+    const saveLink = h('button', { class: 'b', type: 'button' }, 'Bağlantıyı kaydet');
+    saveLink.addEventListener('click', guard(async () => {
+      if (!needTitle()) return;
+      await api('video', { method: 'POST', body: { kind: 'url', title: title.value, src: link.value, secs: secs.value } });
+      toast('Kaydedildi'); await draw();
+    }));
+    file.addEventListener('change', guard(async () => {
+      const f = file.files[0]; if (!f) return;
+      if (!needTitle()) { file.value = ''; return; }
+      if (f.size > 3 * 1024 * 1024) { file.value = ''; toast('Dosya 3 MB’tan büyük. Daha küçük bir video seç ya da YouTube bağlantısı kullan.', true); return; }
+      await api('video', { method: 'POST', body: { kind: 'file', title: title.value, data: await readB64(f), secs: secs.value } });
+      toast('Yüklendi'); await draw();
+    }));
+    root.replaceChildren(h('h2', {}, 'Videolar'),
+      h('div', { class: 'card' },
+        h('p', { class: 'mut' }, 'Bir blog yazısına video bağla. Yazının başlığını seç, sonra ya MP4 dosyası yükle (en fazla 3 MB) ya da YouTube / .mp4 bağlantısı yapıştır. Aynı yazıya yeni video eklersen eskisinin yerine geçer.'),
+        dl, h('label', {}, 'Hangi yazı?', title), h('label', {}, 'Süre', secs),
+        h('label', {}, 'MP4 / WebM dosyası (en fazla 3 MB)', file),
+        h('p', { class: 'mut' }, 'ya da'),
+        h('label', {}, 'Video bağlantısı', link), saveLink),
+      items.length ? items.map((v) => {
+        const del = h('button', { class: 'b danger', type: 'button' }, 'Sil');
+        askDelete(del, 'video', async () => { await api('video', { method: 'DELETE', query: { id: v.id } }); toast('Silindi'); await draw(); });
+        return h('div', { class: 'card' }, h('strong', {}, v.title), h('div', { class: 'mut', style: 'word-break:break-all;margin:4px 0' }, v.kind === 'file' ? 'Yüklenen dosya · ' + (v.size / 1048576).toFixed(1) + ' MB' : v.src), del);
+      }) : h('p', { class: 'mut' }, 'Henüz admin’den eklenmiş video yok. Sitede hazır olan 16 video (Türkçe ve İngilizce) bunlardan ayrıdır; aynı yazıya buradan video eklersen o önceliklidir.'));
+  }
+  await draw();
+}
+
+/* ---------- Takvim: müsait gün ve saatler ---------- */
+async function tabCalendar(root) {
+  const a = await api('availability');
+  const DN = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
+  const days = a.days.slice(), slots = { ...a.slots }, closed = a.closed.slice();
+  const chk = (label, on, fn) => { const i = h('input', { type: 'checkbox' }); i.checked = on; i.addEventListener('change', () => fn(i.checked)); return h('label', { class: 'chk', style: 'display:inline-flex;gap:6px;align-items:center;margin:4px 14px 4px 0' }, i, label); };
+  const num = (v, min, max) => h('input', { type: 'number', min: String(min), max: String(max), value: String(v) });
+  const min = num(a.min, 0, 60), max = num(a.max, 1, 365), per = num(a.perDay, 0, 50);
+  const note = h('input', { type: 'text', maxlength: '200', value: a.note || '', placeholder: 'Örn: Cumartesi yalnızca sabah' });
+  const cd = h('input', { type: 'date' });
+  const list = h('div', {});
+  const drawClosed = () => list.replaceChildren(...closed.sort().map((d) => { const b = h('button', { class: 'b', type: 'button', style: 'margin:4px 8px 4px 0' }, d + ' ×'); b.addEventListener('click', () => { closed.splice(closed.indexOf(d), 1); drawClosed(); }); return b; }));
+  drawClosed();
+  const addC = h('button', { class: 'b', type: 'button' }, 'Kapalı gün ekle');
+  addC.addEventListener('click', () => { if (cd.value && !closed.includes(cd.value)) { closed.push(cd.value); cd.value = ''; drawClosed(); } });
+  const save = h('button', { class: 'b primary', type: 'button' }, 'Kaydet');
+  save.addEventListener('click', guard(async () => {
+    await api('availability', { method: 'PUT', body: { days, slots, closed, min: min.value, max: max.value, perDay: per.value, note: note.value } });
+    toast('Takvim kaydedildi');
+  }));
+  root.replaceChildren(h('h2', {}, 'Takvim'),
+    h('div', { class: 'card' },
+      h('p', { class: 'mut' }, 'Ziyaretçi randevu formunda yalnızca burada açık olan gün ve saatleri seçebilir. Hiçbir şey kapatmazsan her gün açık kalır.'),
+      h('strong', {}, 'Müsait günler'), h('div', {}, [1, 2, 3, 4, 5, 6, 0].map((i) => chk(DN[i], days[i], (v) => { days[i] = v; }))),
+      h('strong', {}, 'Müsait saat aralıkları'), h('div', {}, chk('Sabah', slots.sabah, (v) => { slots.sabah = v; }), chk('Öğleden sonra', slots.ogleden, (v) => { slots.ogleden = v; }), chk('Akşam', slots.aksam, (v) => { slots.aksam = v; })),
+      h('label', {}, 'En az kaç gün sonrası için randevu alınabilsin? (0 = bugün de olur)', min),
+      h('label', {}, 'En fazla kaç gün ilerisi için?', max),
+      h('label', {}, 'Bir günde en fazla kaç randevu? (0 = sınırsız)', per),
+      h('label', {}, 'Formda görünecek kısa not (isteğe bağlı)', note),
+      h('strong', {}, 'Kapalı günler (tatil, izin)'), h('div', { style: 'display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0' }, cd, addC), list,
+      save));
 }
 
 start();

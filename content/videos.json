@@ -111,6 +111,34 @@
    "secs": 49,
    "description": "Herkes zaman zaman duygularıyla yer. Fark etmek, değiştirmenin ilk adımıdır.",
    "uploadDate": "2026-12-26"
+  },
+  {
+   "title": "Doyurucu bir kahvaltı nasıl kurulur?",
+   "slug": "kahvalti-icin-doyurucu-secenekler",
+   "secs": 43,
+   "description": "Sabahı protein ve lifle başlamak öğlene kadar tok kalmana yardım edebilir.",
+   "uploadDate": "2026-12-28"
+  },
+  {
+   "title": "Haftalık yemek hazırlığı: yarım günde bir hafta",
+   "slug": "haftalik-yemek-hazirligi",
+   "secs": 48,
+   "description": "Pazar günü bir saat ayırmak, hafta içi acıkınca hazır yemeğe koşmanı azaltır.",
+   "uploadDate": "2026-12-28"
+  },
+  {
+   "title": "Tatlı isteği geldiğinde ne yapmalı?",
+   "slug": "tatli-isteginde-ne-yapmali",
+   "secs": 40,
+   "description": "Tatlı isteği normaldir. Yasaklamak yerine yönetmek daha kolay.",
+   "uploadDate": "2026-12-28"
+  },
+  {
+   "title": "Mezurayı doğru kullanmak",
+   "slug": "mezura-dogru-kullanma",
+   "secs": 39,
+   "description": "Aynı yerden, aynı şekilde ölçersen haftalık değişimi güvenle görürsün.",
+   "uploadDate": "2026-12-28"
   }
  ],
  "en": [
@@ -225,6 +253,34 @@
    "secs": 50,
    "description": "Everyone eats with their feelings from time to time. Noticing it is the first step to changing it.",
    "uploadDate": "2026-12-26"
+  },
+  {
+   "title": "How to build a filling breakfast",
+   "slug": "kahvalti-icin-doyurucu-secenekler-en",
+   "secs": 42,
+   "description": "Starting the morning with protein and fibre can help you stay full until lunch.",
+   "uploadDate": "2026-12-28"
+  },
+  {
+   "title": "Weekly meal prep: a week in half a day",
+   "slug": "haftalik-yemek-hazirligi-en",
+   "secs": 50,
+   "description": "Setting aside one hour on Sunday means fewer rushes for ready meals when you get hungry midweek.",
+   "uploadDate": "2026-12-28"
+  },
+  {
+   "title": "What to do when a sweet craving hits",
+   "slug": "tatli-isteginde-ne-yapmali-en",
+   "secs": 41,
+   "description": "Sweet cravings are normal. Managing them is easier than banning them.",
+   "uploadDate": "2026-12-28"
+  },
+  {
+   "title": "Using the tape measure correctly",
+   "slug": "mezura-dogru-kullanma-en",
+   "secs": 42,
+   "description": "If you measure the same place in the same way, you can trust the weekly change.",
+   "uploadDate": "2026-12-28"
   }
  ]
 }

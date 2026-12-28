@@ -1,4 +1,5 @@
 // Yönetim API'si. Tüm yollar /api/admin/<eylem> olarak gelir (vercel.json yeniden yazımı ?a=<eylem>).
+import { getAvail, saveAvail } from '../lib/avail.js';
 import crypto from 'node:crypto';
 import { q, num, allow, audit } from '../lib/db.js';
 import { send, readJson, sameOrigin, ipHash, slugify, isoDate } from '../lib/util.js';
@@ -45,6 +46,11 @@ export default async function handler(req, res) {
       case 'DELETE page': return await resetPage(res, url.searchParams.get('slug'));
       case 'GET media': return send(res, 200, { items: (await q(`SELECT id, name, mime, size, created_at FROM media ORDER BY created_at DESC LIMIT 200`)).map(fixInts) });
       case 'POST media': return await uploadMedia(res, body);
+      case 'GET availability': return send(res, 200, await getAvail());
+      case 'PUT availability': { const v = await saveAvail(body); await audit('takvim-kaydet', 'availability'); return send(res, 200, { ok: true, ...v }); }
+      case 'GET videos': return send(res, 200, { items: (await q(`SELECT id, title, kind, src, mime, size, secs, created_at FROM videos ORDER BY created_at DESC LIMIT 200`)).map(fixInts) });
+      case 'POST video': return await saveVideo(res, body);
+      case 'DELETE video': return await deleteVideo(res, url.searchParams.get('id'));
       case 'DELETE media': return await deleteMedia(res, url.searchParams.get('id'));
       default: return bad(res, 'Bilinmeyen işlem', 404);
     }
@@ -209,5 +215,46 @@ async function deleteMedia(res, id) {
   if (!/^[a-f0-9]{16,40}$/.test(id || '')) return bad(res, 'Geçersiz görsel');
   await q(`DELETE FROM media WHERE id = ?`, [id]);
   await audit('gorsel-sil', id);
+  return send(res, 200, { ok: true });
+}
+
+// ---- Videolar: ya mp4 dosyası (en fazla ~3 MB, veritabanında saklanır) ya da bağlantı (YouTube / doğrudan mp4) ----
+function sniffVideo(buf) {
+  if (buf.length > 12 && buf.subarray(4, 8).toString() === 'ftyp') return 'video/mp4';
+  if (buf.length > 4 && buf.subarray(0, 4).toString('hex') === '1a45dfa3') return 'video/webm';
+  return null;
+}
+const YT = /^https:\/\/(?:www\.|m\.)?(?:youtube\.com\/(?:watch\?(?:[^#]*&)?v=|shorts\/|embed\/)|youtu\.be\/)[\w-]{11}/;
+
+async function saveVideo(res, b) {
+  const title = str(b.title, 200);
+  if (!title) return bad(res, 'Hangi yazıya ait olduğunu (yazı başlığını) yaz.');
+  const secs = int(b.secs, 0, 0, 7200);
+  const id = crypto.randomBytes(10).toString('hex');
+  const now = new Date().toISOString();
+  if (b.kind === 'url') {
+    const src = str(b.src, 500);
+    if (!/^https:\/\//.test(src)) return bad(res, 'Bağlantı https:// ile başlamalı.');
+    if (!YT.test(src) && !/\.(mp4|webm)(\?.*)?$/i.test(src)) return bad(res, 'Bağlantı bir YouTube adresi ya da .mp4 / .webm dosyasına giden doğrudan bağlantı olmalı.');
+    await q(`DELETE FROM videos WHERE title = ?`, [title]);
+    await q(`INSERT INTO videos(id,title,kind,src,secs,created_at) VALUES (?,?,?,?,?,?)`, [id, title, 'url', src, secs, now]);
+  } else {
+    const data = String(b.data || '').replace(/^data:[^,]*,/, '');
+    if (!/^[A-Za-z0-9+/=\r\n]+$/.test(data) || data.length < 100) return bad(res, 'Geçersiz video verisi');
+    if (data.length > 4_000_000) return bad(res, 'Video çok büyük (en fazla yaklaşık 3 MB). Daha küçük bir dosya seç ya da videoyu YouTube’a yükleyip bağlantısını yapıştır.', 413);
+    const buf = Buffer.from(data, 'base64');
+    const mime = sniffVideo(buf);
+    if (!mime) return bad(res, 'Yalnızca MP4 ya da WebM video yüklenebilir.', 415);
+    await q(`DELETE FROM videos WHERE title = ?`, [title]);
+    await q(`INSERT INTO videos(id,title,kind,data,mime,size,secs,created_at) VALUES (?,?,?,?,?,?,?,?)`, [id, title, 'file', buf.toString('base64'), mime, buf.length, secs, now]);
+  }
+  await audit('video-kaydet', id);
+  return send(res, 200, { ok: true, id });
+}
+
+async function deleteVideo(res, id) {
+  if (!/^[a-f0-9]{16,40}$/.test(id || '')) return bad(res, 'Geçersiz video');
+  await q(`DELETE FROM videos WHERE id = ?`, [id]);
+  await audit('video-sil', id);
   return send(res, 200, { ok: true });
 }

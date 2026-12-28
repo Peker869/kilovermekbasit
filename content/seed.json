@@ -176,6 +176,38 @@
    "body_html": "<p>Önce fark et: aç mısın, yoksa stresli, yorgun ya da canın mı sıkılıyor? Açlık yavaş gelir, duygusal yeme birden gelir.</p><p>Yemeden önce on dakika bekle. Bir bardak su iç, kısa bir yürüyüş yap ya da birine mesaj at.</p><p>Evde en çok yediğin şeyleri gözden uzak tut. Bulması zor olan şey daha az yenir.</p><p>Yemek dışında seni rahatlatan bir şey bul: müzik, nefes egzersizi, kısa bir yürüyüş.</p><p>Kontrolünü kaybettiğini hissediyorsan ya da bu çok sıklaşıyorsa bir uzmandan destek al.</p>",
    "reading_minutes": 4,
    "position": 15
+  },
+  {
+   "slug": "kahvalti-icin-doyurucu-secenekler",
+   "title": "Doyurucu bir kahvaltı nasıl kurulur?",
+   "summary": "Sabahı protein ve lifle başlamak öğlene kadar tok kalmana yardım edebilir.",
+   "body_html": "<p>Proteinle başla: yumurta, peynir, yoğurt ya da süt. Protein seni daha uzun süre tok tutar.</p><p>Lif ekle: salatalık, domates, yeşillik, meyve ya da tam tahıllı ekmek. Lif de doygunluğa yardım eder.</p><p>Şekerli ve hamurlu şeyleri azalt. Simit, poğaça ve reçel sabahı hızlı yükseltip çabuk acıktırabilir.</p><p>Kahvaltıyı hazır bekletme, bir gece önce planla. Hazır duran sağlıklı seçenek, acele sabahta işini kolaylaştırır.</p>",
+   "reading_minutes": 3,
+   "position": 16
+  },
+  {
+   "slug": "haftalik-yemek-hazirligi",
+   "title": "Haftalık yemek hazırlığı: yarım günde bir hafta",
+   "summary": "Pazar günü bir saat ayırmak, hafta içi acıkınca hazır yemeğe koşmanı azaltır.",
+   "body_html": "<p>Bir pazar saati ayır. Hepsini yapmana gerek yok; sadece temel parçaları hazırla.</p><p>Bir protein pişir: tavuk, köfte, haşlanmış yumurta ya da mercimek. Üç dört güne yeter.</p><p>Bir tahıl ve bir sebze hazırla: bulgur ya da pilav, fırında sebze ya da yıkanmış salata malzemeleri.</p><p>Kapaklı kaplara öğün öğün böl. Buzdolabında üç dört gün, dondurucuda daha uzun durur.</p><p>Soğuk saklama kurallarına dikkat et: pişen yemeği iki saat içinde buzdolabına koy.</p>",
+   "reading_minutes": 4,
+   "position": 17
+  },
+  {
+   "slug": "tatli-isteginde-ne-yapmali",
+   "title": "Tatlı isteği geldiğinde ne yapmalı?",
+   "summary": "Tatlı isteği normaldir. Yasaklamak yerine yönetmek daha kolay.",
+   "body_html": "<p>Önce düzenli ye. Uzun süre aç kalmak tatlı isteğini artırabilir. Öğünleri atlama.</p><p>Bir bardak su iç ve on dakika bekle. İstek çoğu zaman geçer ya da hafifler.</p><p>İstersen küçük bir porsiyon ye: iki kare çikolata, bir meyve ya da bir kase yoğurt ve bal. Tabağa koy, paketten yeme.</p><p>Eve çok tatlı alma. Gözünün önünde olmayan şey daha az akla gelir.</p>",
+   "reading_minutes": 3,
+   "position": 18
+  },
+  {
+   "slug": "mezura-dogru-kullanma",
+   "title": "Mezurayı doğru kullanmak",
+   "summary": "Aynı yerden, aynı şekilde ölçersen haftalık değişimi güvenle görürsün.",
+   "body_html": "<p>Ayakta, rahat nefes alırken ölç. Mezurayı göbek deliği hizasından yere paralel sar.</p><p>Sıkma, karnını içeri çekme. Mezura cildi çökertmesin; sadece dokunsun.</p><p>Her seferinde aynı saatte ölç. Sabah, kahvaltıdan önce iyi bir zamandır.</p><p>Haftada bir ölç ve yaz. Bir iki cm oynama normaldir; üç dört haftalık eğilime bak.</p>",
+   "reading_minutes": 3,
+   "position": 19
   }
  ]
 }

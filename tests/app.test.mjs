@@ -41,14 +41,14 @@ test('paketler ve blog veritabanından gelir; fiyat özeti üretilir', async () 
 });
 
 test('randevu: doğrulama, bal küpü, KVKK, hız sınırı', async () => {
-  const ok = { name: 'Deneme Kişi', contact: '0554 352 20 85', date: '2027-01-15', slot: 'Sabah', package: 'Tanışma', goal: '<b>hedef</b>', kvkk: true, website: '' };
+  const ok = { name: 'Deneme Kişi', contact: '0532 456 78 90', date: '2027-01-15', slot: 'Sabah', package: 'Tanışma', goal: '<b>hedef</b>', kvkk: true, website: '' };
   assert.equal((await J('/api/randevu', { method: 'POST', body: { ...ok, kvkk: false } })).status, 400);
   assert.equal((await J('/api/randevu', { method: 'POST', body: { ...ok, contact: '123' } })).status, 400);
   assert.equal((await J('/api/randevu', { method: 'POST', body: { ...ok, date: '2027-02-31' } })).status, 400);
   assert.equal((await J('/api/randevu', { method: 'POST', body: { ...ok, name: ' ' } })).status, 400);
   assert.equal((await J('/api/randevu', { method: 'POST', body: { ...ok, website: 'spam.com' } })).status, 200);
   assert.equal((await J('/api/randevu', { method: 'POST', body: ok, headers: { Origin: 'https://evil.example' } })).status, 403);
-  assert.equal((await J('/api/randevu')).status, 405);
+  assert.equal((await fetch(base + '/api/randevu', { method: 'PUT' })).status, 405);
   const r = await J('/api/randevu', { method: 'POST', body: ok }); assert.equal(r.status, 200);
   let last; for (let i = 0; i < 6; i++) last = await J('/api/randevu', { method: 'POST', body: ok });
   assert.equal(last.status, 429);
