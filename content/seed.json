@@ -111,5 +111,71 @@
    "reading_minutes": 4,
    "position": 7
   }
+ ],
+ "extra_posts": [
+  {
+   "slug": "su-icme-aliskanligi-icin-uc-ipucu",
+   "title": "Su içmeyi alışkanlık hâline getirmek",
+   "summary": "Gün içinde su içmeyi unutmak çok yaygın. Üç küçük ipucu işini kolaylaştırır.",
+   "body_html": "<p>Güne bir bardak suyla başla. Yatağın yanına ya da mutfağa dolu bir bardak koy; uyanınca ilk iş o olsun.</p><p>Yanında hep bir şişe taşı. Gözünün önünde duran su daha çok içilir. Masana, çantana ya da arabana bir şişe bırak.</p><p>Öğünlerden önce bir bardak su iç. Bu, hem günlük suyunu tamamlamana hem de daha dengeli yemene yardım edebilir.</p><p>İhtiyaç kişiye, havaya ve harekete göre değişir. Bir hastalığın varsa ne kadar içeceğini doktoruna sor.</p>",
+   "reading_minutes": 3,
+   "position": 8
+  },
+  {
+   "slug": "porsiyonu-gozle-olcmek",
+   "title": "Porsiyonu elinle nasıl ölçersin?",
+   "summary": "Terazi olmadan da porsiyonu yaklaşık ölçebilirsin. Elin her zaman yanında.",
+   "body_html": "<p>Avuç içi kadar protein: tavuk, balık, et, yumurta ya da baklagil. Bu, bir öğün için yaklaşık bir porsiyondur.</p><p>Yumruk kadar karbonhidrat: pilav, makarna, bulgur ya da patates. Yumruğunu aşmayan bir miktar iyi bir başlangıçtır.</p><p>İki avuç dolusu sebze: tabağın yarısını sebze yap. Sebze doyurur ve tabağı hafifletir.</p><p>Başparmak kadar yağ: zeytinyağı, ceviz ya da peynir. Elin büyüklüğü kişiye göre değiştiği için bu, kabaca bir rehberdir.</p>",
+   "reading_minutes": 3,
+   "position": 9
+  },
+  {
+   "slug": "uyku-ve-kilo-iliskisi",
+   "title": "Uyku ve kilo arasındaki bağ",
+   "summary": "Az uyuyunca daha çok acıkmak normal. Uykuyu düzene sokmak yemeyi de rahatlatır.",
+   "body_html": "<p>Uykusuz kalınca iştah çoğu kişide artar ve şekerli, yağlı şeyler daha çok çeker. Bu yüzden uyku, kilo planının bir parçasıdır.</p><p>Her gün aynı saatte yat ve aynı saatte kalk. Hafta sonu da saatini çok kaydırma.</p><p>Yatmadan bir saat önce ekranı bırak. Telefon ve televizyon uykuya dalmayı geciktirebilir.</p><p>Öğleden sonra kahveyi azalt, akşam ağır yemekten kaçın. Uyku sorunu uzun sürüyorsa doktora danış.</p>",
+   "reading_minutes": 3,
+   "position": 10
+  },
+  {
+   "slug": "pazar-alisverisi-listesi",
+   "title": "Haftalık alışverişte nelere dikkat etmeli?",
+   "summary": "Düzgün bir alışveriş, haftanın yemek planının yarısıdır. Eve ne girerse o yenir.",
+   "body_html": "<p>Listeyle git. Evdeki buzdolabına ve dolaba bakıp eksikleri yaz. Listede olmayanı sepete atma.</p><p>Tok karnına alışverişe çık. Aç gidince hazır atıştırmalıklar daha çekici görünür.</p><p>Önce sebze, meyve, yumurta, süt ürünleri, baklagil ve et reyonuna bak. Market genelde bu ürünleri kenarlara koyar.</p><p>Paketli ürünlerde etiketi oku. İçindeki şeker ve tuz miktarına bak, kısa içerik listesi olanı seç.</p><p>Atıştırmalığı az al. Evde yoksa gece mutfağa gitmek de zorlaşır.</p>",
+   "reading_minutes": 4,
+   "position": 11
+  },
+  {
+   "slug": "akilli-atistirmalik-secimi",
+   "title": "Akıllı atıştırmalık nasıl seçilir?",
+   "summary": "Atıştırmak yasak değil. Tok tutan ve doyuran bir şey seçmek yeter.",
+   "body_html": "<p>Yanında protein olsun: yoğurt, haşlanmış yumurta, peynir ya da bir avuç kuruyemiş. Protein seni daha uzun süre tok tutar.</p><p>Lifli bir şey ekle: meyve, çiğ sebze ya da tam tahıllı bir dilim ekmek. Lif de doygunluğa yardım eder.</p><p>Porsiyonu paketten değil, tabaktan ye. Torbadan yemek ne kadar yediğini unutturur; bir avuç kadarını tabağa ya da kaseye koy.</p><p>Gerçekten aç mısın, yoksa canın mı sıkıldı? Önce bir bardak su iç, on dakika bekle. Hâlâ açsan atıştır.</p>",
+   "reading_minutes": 3,
+   "position": 12
+  },
+  {
+   "slug": "platoyu-asmak",
+   "title": "Kilo vermek yavaşlayınca ne yapmalı?",
+   "summary": "Bir süre sonra tartının yavaşlaması çok yaygın. Panik yapmadan birkaç şeye bakabilirsin.",
+   "body_html": "<p>Önce süreye bak. Bir iki hafta yerinde saymak normaldir. Tek bir tartı değerine değil, birkaç haftalık eğilime bak.</p><p>Tartının yanında mezurayı kullan. Bel çevren inerken kilo yerinde duruyor olabilir.</p><p>Porsiyonlar zamanla büyüyebilir. Bir hafta boyunca ne yediğini yaz ve öğünleri yeniden gözden geçir.</p><p>Hareketi biraz artır, uykuya dikkat et. Birkaç hafta sonra da değişiklik yoksa planını birlikte gözden geçirelim.</p>",
+   "reading_minutes": 3,
+   "position": 13
+  },
+  {
+   "slug": "yavas-yemek",
+   "title": "Yavaş yemek neden işe yarar?",
+   "summary": "Doyduğunu fark etmen yaklaşık yirmi dakika sürer. Yavaş yemek buna zaman tanır.",
+   "body_html": "<p>Bedenin doyma sinyalini göndermesi biraz zaman alır. Hızlı yersen sinyal gelmeden fazla yemiş olursun.</p><p>Her lokmadan sonra çatalı bırak. Bu küçük alışkanlık hızını kendiliğinden düşürür.</p><p>İyice çiğne ve tadına bak. Bir öğünü yirmi dakikaya yaymayı dene.</p><p>Telefonu ve televizyonu kapat. Ekrana bakarak yemek ne kadar yediğini fark etmeni zorlaştırır.</p>",
+   "reading_minutes": 3,
+   "position": 14
+  },
+  {
+   "slug": "stres-ve-duygusal-yeme",
+   "title": "Canın sıkılınca yemek: duygusal yeme",
+   "summary": "Herkes zaman zaman duygularıyla yer. Fark etmek, değiştirmenin ilk adımıdır.",
+   "body_html": "<p>Önce fark et: aç mısın, yoksa stresli, yorgun ya da canın mı sıkılıyor? Açlık yavaş gelir, duygusal yeme birden gelir.</p><p>Yemeden önce on dakika bekle. Bir bardak su iç, kısa bir yürüyüş yap ya da birine mesaj at.</p><p>Evde en çok yediğin şeyleri gözden uzak tut. Bulması zor olan şey daha az yenir.</p><p>Yemek dışında seni rahatlatan bir şey bul: müzik, nefes egzersizi, kısa bir yürüyüş.</p><p>Kontrolünü kaybettiğini hissediyorsan ya da bu çok sıklaşıyorsa bir uzmandan destek al.</p>",
+   "reading_minutes": 4,
+   "position": 15
+  }
  ]
 }
