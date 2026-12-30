@@ -496,14 +496,68 @@ nav a.pill[aria-current="page"] { box-shadow: 0 0 0 3px color-mix(in srgb, var(-
 
   <section style="padding-top:0">
     <span class="eyebrow">Spor salonu planı</span>
-    <h2>Salona gidenler için üç günlük basit program.</h2>
-    <p class="section-intro">Haftada 3 gün, aralarında en az bir gün dinlen (örneğin Pazartesi, Çarşamba, Cuma). Diğer günlerde 20–30 dakika tempolu yürüyüş ekleyebilirsin.</p>
-    <h3 style="margin:28px 0 0">1. gün · Tüm vücut A</h3>
-    <div class="menu-wrap"><table><tr><th>Isınma</th><td>Koşu bandında tempolu yürüyüş ya da eliptik<small>Rahat tempo</small></td><td class="num" style="white-space:nowrap">5–&#8288;10&nbsp;dk</td></tr><tr><th>Squat ya da bacak presi</th><td>Bacak ve kalça<small>Ağırlığı hafif seç, formu bozma</small></td><td class="num" style="white-space:nowrap">3&nbsp;×&nbsp;10</td></tr><tr><th>Göğüs presi</th><td>Makine ya da dumbbell<small>Omuzlar geride, sırt sabit</small></td><td class="num" style="white-space:nowrap">3&nbsp;×&nbsp;10</td></tr><tr><th>Oturarak kürek çekişi</th><td>Sırt<small>Kürek kemiklerini birbirine yaklaştır</small></td><td class="num" style="white-space:nowrap">3&nbsp;×&nbsp;10</td></tr><tr><th>Omuz presi</th><td>Dumbbell<small>Hafif başla</small></td><td class="num" style="white-space:nowrap">2&nbsp;×&nbsp;10</td></tr><tr><th>Plank</th><td>Karın<small>Kalçayı düşürme</small></td><td class="num" style="white-space:nowrap">3&nbsp;×&nbsp;30&nbsp;sn</td></tr></table></div>
-    <h3 style="margin:28px 0 0">2. gün · Tüm vücut B</h3>
-    <div class="menu-wrap"><table><tr><th>Isınma</th><td>Koşu bandı ya da bisiklet<small>Rahat tempo</small></td><td class="num" style="white-space:nowrap">5–&#8288;10&nbsp;dk</td></tr><tr><th>Bacak presi</th><td>Bacak<small>Dizleri içe düşürme</small></td><td class="num" style="white-space:nowrap">3&nbsp;×&nbsp;12</td></tr><tr><th>Lat pulldown (üstten çekiş)</th><td>Sırt<small>Bara göğsüne doğru çek</small></td><td class="num" style="white-space:nowrap">3&nbsp;×&nbsp;10</td></tr><tr><th>Eğimli dumbbell press</th><td>Üst göğüs<small>Kontrollü indir</small></td><td class="num" style="white-space:nowrap">3&nbsp;×&nbsp;10</td></tr><tr><th>Romanian deadlift (RDL)</th><td>Hafif dumbbell ile arka bacak<small>Sırt düz, kalçayı geriye it</small></td><td class="num" style="white-space:nowrap">3&nbsp;×&nbsp;10</td></tr><tr><th>Pushdown ve biceps curl</th><td>Kol<small>İkisini art arda yap</small></td><td class="num" style="white-space:nowrap">2&nbsp;×&nbsp;12</td></tr></table></div>
-    <h3 style="margin:28px 0 0">3. gün · Tüm vücut C</h3>
-    <div class="menu-wrap"><table><tr><th>Isınma</th><td>Eliptik ya da koşu bandı<small>Rahat tempo</small></td><td class="num" style="white-space:nowrap">5–&#8288;10&nbsp;dk</td></tr><tr><th>Goblet squat</th><td>Tek dumbbell ile<small>Göğüs dik, topuklar yerde</small></td><td class="num" style="white-space:nowrap">3&nbsp;×&nbsp;10</td></tr><tr><th>Kablo ile kürek çekişi</th><td>Sırt<small>Omuzları kulaklardan uzak tut</small></td><td class="num" style="white-space:nowrap">3&nbsp;×&nbsp;10</td></tr><tr><th>Göğüs presi ya da şınav</th><td>Göğüs<small>Zorlanırsan dizler yerde şınav</small></td><td class="num" style="white-space:nowrap">3&nbsp;×&nbsp;10</td></tr><tr><th>Kalça itişi (hip thrust)</th><td>Kalça<small>Üstte bir saniye bekle</small></td><td class="num" style="white-space:nowrap">3&nbsp;×&nbsp;12</td></tr><tr><th>Yan plank</th><td>Karın yanları<small>Her iki yana</small></td><td class="num" style="white-space:nowrap">2&nbsp;×&nbsp;20&nbsp;sn</td></tr></table></div>
+    <h2>Salona gidenler için bir haftalık basit program.</h2>
+    <p class="section-intro">Haftada 3 gün ağırlık, arada yürüyüş ve dinlenme. Günlerin üstüne tıkla, o günün hareketlerini gör.</p>
+    <div class="tabs" role="tablist" aria-label="Salon günleri">
+      <button class="tab" role="tab" type="button" id="stab0" aria-selected="true" aria-controls="salon0">Pazartesi</button>
+      <button class="tab" role="tab" type="button" id="stab1" aria-selected="false" aria-controls="salon1">Salı</button>
+      <button class="tab" role="tab" type="button" id="stab2" aria-selected="false" aria-controls="salon2">Çarşamba</button>
+      <button class="tab" role="tab" type="button" id="stab3" aria-selected="false" aria-controls="salon3">Perşembe</button>
+      <button class="tab" role="tab" type="button" id="stab4" aria-selected="false" aria-controls="salon4">Cuma</button>
+      <button class="tab" role="tab" type="button" id="stab5" aria-selected="false" aria-controls="salon5">Cumartesi</button>
+      <button class="tab" role="tab" type="button" id="stab6" aria-selected="false" aria-controls="salon6">Pazar</button>
+    </div>
+    <div role="tabpanel" id="salon0" aria-labelledby="stab0">
+      <div class="moves">
+        <div class="move"><h3>Isınma</h3><p>Koşu bandında tempolu yürüyüş ya da eliptik. Rahat tempo.</p><span class="rep">5–10 dk</span></div>
+        <div class="move"><h3>Squat ya da bacak presi</h3><p>Hafif bir ağırlık seç, dizler ayak uçlarını geçmesin.</p><span class="rep">3 × 10</span></div>
+        <div class="move"><h3>Göğüs presi</h3><p>Makine ya da dumbbell. Omuzlar geride, sırt sabit.</p><span class="rep">3 × 10</span></div>
+        <div class="move"><h3>Oturarak kürek çekişi</h3><p>Kürek kemiklerini birbirine yaklaştır.</p><span class="rep">3 × 10</span></div>
+        <div class="move"><h3>Omuz presi</h3><p>Hafif dumbbell ile başla.</p><span class="rep">2 × 10</span></div>
+        <div class="move"><h3>Plank</h3><p>Kalçayı düşürme, karnını sık.</p><span class="rep">3 × 30 sn</span></div>
+      </div>
+    </div>
+    <div role="tabpanel" id="salon1" aria-labelledby="stab1" hidden>
+      <div class="moves">
+        <div class="move"><h3>Tempolu yürüyüş</h3><p>Koşu bandı ya da dışarıda. Konuşabilmelisin.</p><span class="rep">30 dk</span></div>
+        <div class="move"><h3>Hafif esneme</h3><p>Baldır, kalça önü ve sırt.</p><span class="rep">10 dk</span></div>
+      </div>
+    </div>
+    <div role="tabpanel" id="salon2" aria-labelledby="stab2" hidden>
+      <div class="moves">
+        <div class="move"><h3>Isınma</h3><p>Koşu bandı ya da bisiklet. Rahat tempo.</p><span class="rep">5–10 dk</span></div>
+        <div class="move"><h3>Bacak presi</h3><p>Dizleri içe düşürme.</p><span class="rep">3 × 12</span></div>
+        <div class="move"><h3>Üstten çekiş (lat pulldown)</h3><p>Barı göğsüne doğru çek.</p><span class="rep">3 × 10</span></div>
+        <div class="move"><h3>Eğimli dumbbell press</h3><p>Kontrollü indir, hızlı itme.</p><span class="rep">3 × 10</span></div>
+        <div class="move"><h3>Romanian deadlift (RDL)</h3><p>Hafif dumbbell, sırt düz, kalçayı geriye it.</p><span class="rep">3 × 10</span></div>
+        <div class="move"><h3>Pushdown ve biceps curl</h3><p>İkisini art arda yap.</p><span class="rep">2 × 12</span></div>
+      </div>
+    </div>
+    <div role="tabpanel" id="salon3" aria-labelledby="stab3" hidden>
+      <div class="moves">
+        <div class="move"><h3>Dinlenme</h3><p>Rahat bir yürüyüş yeterli. Kaslar dinlenirken güçlenir.</p><span class="rep">–</span></div>
+      </div>
+    </div>
+    <div role="tabpanel" id="salon4" aria-labelledby="stab4" hidden>
+      <div class="moves">
+        <div class="move"><h3>Isınma</h3><p>Eliptik ya da koşu bandı. Rahat tempo.</p><span class="rep">5–10 dk</span></div>
+        <div class="move"><h3>Goblet squat</h3><p>Tek dumbbell ile. Göğüs dik, topuklar yerde.</p><span class="rep">3 × 10</span></div>
+        <div class="move"><h3>Kablo ile kürek çekişi</h3><p>Omuzları kulaklardan uzak tut.</p><span class="rep">3 × 10</span></div>
+        <div class="move"><h3>Göğüs presi ya da şınav</h3><p>Zorlanırsan dizler yerde şınav yap.</p><span class="rep">3 × 10</span></div>
+        <div class="move"><h3>Kalça itişi (hip thrust)</h3><p>Üstte bir saniye bekle.</p><span class="rep">3 × 12</span></div>
+        <div class="move"><h3>Yan plank</h3><p>Her iki yana.</p><span class="rep">2 × 20 sn</span></div>
+      </div>
+    </div>
+    <div role="tabpanel" id="salon5" aria-labelledby="stab5" hidden>
+      <div class="moves">
+        <div class="move"><h3>Rahat yürüyüş</h3><p>Park ya da sahilde, keyifli bir tempoda.</p><span class="rep">40 dk</span></div>
+      </div>
+    </div>
+    <div role="tabpanel" id="salon6" aria-labelledby="stab6" hidden>
+      <div class="moves">
+        <div class="move"><h3>Dinlenme</h3><p>Bir sonraki hafta için dinlen.</p><span class="rep">–</span></div>
+      </div>
+    </div>
     <p class="note">Her harekette 8–12 tekrar yap; son iki tekrar zorlayıcı ama formu bozmayacak kadar olsun. Setler arasında 60–90 saniye dinlen. Bir ağırlığı iki hafta rahat kaldırırsan %5 kadar artır. Aletleri bilmiyorsan salondaki antrenörden göstermesini iste.</p>
   </section>
 
@@ -542,25 +596,27 @@ nav a.pill[aria-current="page"] { box-shadow: 0 0 0 3px color-mix(in srgb, var(-
 </div>
 <script>
 (function () {
-  var tabs = [].slice.call(document.querySelectorAll(".tab"));
-  function show(i) {
-    tabs.forEach(function (t, k) {
-      var on = k === i;
-      t.setAttribute("aria-selected", on ? "true" : "false");
-      t.tabIndex = on ? 0 : -1;
-      document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+  [].slice.call(document.querySelectorAll(".tabs")).forEach(function (box) {
+    var tabs = [].slice.call(box.querySelectorAll(".tab"));
+    function show(i) {
+      tabs.forEach(function (t, k) {
+        var on = k === i;
+        t.setAttribute("aria-selected", on ? "true" : "false");
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+      });
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function () { show(i); });
+      t.addEventListener("keydown", function (e) {
+        var j = -1;
+        if (e.key === "ArrowRight") j = (i + 1) % tabs.length;
+        if (e.key === "ArrowLeft") j = (i + tabs.length - 1) % tabs.length;
+        if (j >= 0) { show(j); tabs[j].focus(); }
+      });
     });
-  }
-  tabs.forEach(function (t, i) {
-    t.addEventListener("click", function () { show(i); });
-    t.addEventListener("keydown", function (e) {
-      var j = -1;
-      if (e.key === "ArrowRight") j = (i + 1) % tabs.length;
-      if (e.key === "ArrowLeft") j = (i + tabs.length - 1) % tabs.length;
-      if (j >= 0) { show(j); tabs[j].focus(); }
-    });
+    show(0);
   });
-  show(0);
 })();
 </script>
 <script>

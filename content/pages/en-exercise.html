@@ -496,14 +496,68 @@ nav a.pill[aria-current="page"] { box-shadow: 0 0 0 3px color-mix(in srgb, var(-
 
   <section style="padding-top:0">
     <span class="eyebrow">Gym plan</span>
-    <h2>A simple three-day plan for the gym.</h2>
-    <p class="section-intro">Train 3 days a week with at least one rest day between sessions (for example Monday, Wednesday, Friday). On other days you can add a 20–30 minute brisk walk.</p>
-    <h3 style="margin:28px 0 0">Day 1 · Full body A</h3>
-    <div class="menu-wrap"><table><tr><th>Warm-up</th><td>Brisk treadmill walk or cross-trainer<small>Easy pace</small></td><td class="num" style="white-space:nowrap">5–&#8288;10&nbsp;min</td></tr><tr><th>Squat or leg press</th><td>Legs and glutes<small>Pick a light weight, keep good form</small></td><td class="num" style="white-space:nowrap">3&nbsp;×&nbsp;10</td></tr><tr><th>Chest press</th><td>Machine or dumbbells<small>Shoulders back, back steady</small></td><td class="num" style="white-space:nowrap">3&nbsp;×&nbsp;10</td></tr><tr><th>Seated row</th><td>Back<small>Squeeze the shoulder blades together</small></td><td class="num" style="white-space:nowrap">3&nbsp;×&nbsp;10</td></tr><tr><th>Shoulder press</th><td>Dumbbells<small>Start light</small></td><td class="num" style="white-space:nowrap">2&nbsp;×&nbsp;10</td></tr><tr><th>Plank</th><td>Core<small>Do not let the hips sag</small></td><td class="num" style="white-space:nowrap">3&nbsp;×&nbsp;30&nbsp;sec</td></tr></table></div>
-    <h3 style="margin:28px 0 0">Day 2 · Full body B</h3>
-    <div class="menu-wrap"><table><tr><th>Warm-up</th><td>Treadmill or bike<small>Easy pace</small></td><td class="num" style="white-space:nowrap">5–&#8288;10&nbsp;min</td></tr><tr><th>Leg press</th><td>Legs<small>Knees stay in line with toes</small></td><td class="num" style="white-space:nowrap">3&nbsp;×&nbsp;12</td></tr><tr><th>Lat pulldown</th><td>Back<small>Pull the bar to your chest</small></td><td class="num" style="white-space:nowrap">3&nbsp;×&nbsp;10</td></tr><tr><th>Incline dumbbell press</th><td>Upper chest<small>Lower slowly</small></td><td class="num" style="white-space:nowrap">3&nbsp;×&nbsp;10</td></tr><tr><th>Romanian deadlift</th><td>Hamstrings, light dumbbells<small>Flat back, hips back</small></td><td class="num" style="white-space:nowrap">3&nbsp;×&nbsp;10</td></tr><tr><th>Triceps pushdown and biceps curl</th><td>Arms<small>Do them back to back</small></td><td class="num" style="white-space:nowrap">2&nbsp;×&nbsp;12</td></tr></table></div>
-    <h3 style="margin:28px 0 0">Day 3 · Full body C</h3>
-    <div class="menu-wrap"><table><tr><th>Warm-up</th><td>Cross-trainer or treadmill<small>Easy pace</small></td><td class="num" style="white-space:nowrap">5–&#8288;10&nbsp;min</td></tr><tr><th>Goblet squat</th><td>One dumbbell<small>Chest up, heels down</small></td><td class="num" style="white-space:nowrap">3&nbsp;×&nbsp;10</td></tr><tr><th>Cable row</th><td>Back<small>Keep shoulders away from ears</small></td><td class="num" style="white-space:nowrap">3&nbsp;×&nbsp;10</td></tr><tr><th>Chest press or push-up</th><td>Chest<small>Knee push-ups if it is hard</small></td><td class="num" style="white-space:nowrap">3&nbsp;×&nbsp;10</td></tr><tr><th>Hip thrust</th><td>Glutes<small>Pause for a second at the top</small></td><td class="num" style="white-space:nowrap">3&nbsp;×&nbsp;12</td></tr><tr><th>Side plank</th><td>Side core<small>Both sides</small></td><td class="num" style="white-space:nowrap">2&nbsp;×&nbsp;20&nbsp;sec</td></tr></table></div>
+    <h2>A simple one-week plan for the gym.</h2>
+    <p class="section-intro">Three days of weights, with walking and rest in between. Tap a day to see its exercises.</p>
+    <div class="tabs" role="tablist" aria-label="Gym days">
+      <button class="tab" role="tab" type="button" id="stab0" aria-selected="true" aria-controls="salon0">Monday</button>
+      <button class="tab" role="tab" type="button" id="stab1" aria-selected="false" aria-controls="salon1">Tuesday</button>
+      <button class="tab" role="tab" type="button" id="stab2" aria-selected="false" aria-controls="salon2">Wednesday</button>
+      <button class="tab" role="tab" type="button" id="stab3" aria-selected="false" aria-controls="salon3">Thursday</button>
+      <button class="tab" role="tab" type="button" id="stab4" aria-selected="false" aria-controls="salon4">Friday</button>
+      <button class="tab" role="tab" type="button" id="stab5" aria-selected="false" aria-controls="salon5">Saturday</button>
+      <button class="tab" role="tab" type="button" id="stab6" aria-selected="false" aria-controls="salon6">Sunday</button>
+    </div>
+    <div role="tabpanel" id="salon0" aria-labelledby="stab0">
+      <div class="moves">
+        <div class="move"><h3>Warm-up</h3><p>Brisk treadmill walk or cross-trainer. Easy pace.</p><span class="rep">5–10 min</span></div>
+        <div class="move"><h3>Squat or leg press</h3><p>Pick a light weight, knees stay behind the toes.</p><span class="rep">3 × 10</span></div>
+        <div class="move"><h3>Chest press</h3><p>Machine or dumbbells. Shoulders back, back steady.</p><span class="rep">3 × 10</span></div>
+        <div class="move"><h3>Seated row</h3><p>Squeeze the shoulder blades together.</p><span class="rep">3 × 10</span></div>
+        <div class="move"><h3>Shoulder press</h3><p>Start with light dumbbells.</p><span class="rep">2 × 10</span></div>
+        <div class="move"><h3>Plank</h3><p>Do not let the hips sag; brace your core.</p><span class="rep">3 × 30 sec</span></div>
+      </div>
+    </div>
+    <div role="tabpanel" id="salon1" aria-labelledby="stab1" hidden>
+      <div class="moves">
+        <div class="move"><h3>Brisk walk</h3><p>Treadmill or outdoors. You should be able to talk.</p><span class="rep">30 min</span></div>
+        <div class="move"><h3>Light stretching</h3><p>Calves, hip flexors and back.</p><span class="rep">10 min</span></div>
+      </div>
+    </div>
+    <div role="tabpanel" id="salon2" aria-labelledby="stab2" hidden>
+      <div class="moves">
+        <div class="move"><h3>Warm-up</h3><p>Treadmill or bike. Easy pace.</p><span class="rep">5–10 min</span></div>
+        <div class="move"><h3>Leg press</h3><p>Do not let the knees fall inward.</p><span class="rep">3 × 12</span></div>
+        <div class="move"><h3>Lat pulldown</h3><p>Pull the bar to your chest.</p><span class="rep">3 × 10</span></div>
+        <div class="move"><h3>Incline dumbbell press</h3><p>Lower slowly, press smoothly.</p><span class="rep">3 × 10</span></div>
+        <div class="move"><h3>Romanian deadlift (RDL)</h3><p>Light dumbbells, flat back, hips back.</p><span class="rep">3 × 10</span></div>
+        <div class="move"><h3>Pushdown and biceps curl</h3><p>Do them back to back.</p><span class="rep">2 × 12</span></div>
+      </div>
+    </div>
+    <div role="tabpanel" id="salon3" aria-labelledby="stab3" hidden>
+      <div class="moves">
+        <div class="move"><h3>Rest</h3><p>An easy walk is enough. Muscles get stronger while they rest.</p><span class="rep">–</span></div>
+      </div>
+    </div>
+    <div role="tabpanel" id="salon4" aria-labelledby="stab4" hidden>
+      <div class="moves">
+        <div class="move"><h3>Warm-up</h3><p>Cross-trainer or treadmill. Easy pace.</p><span class="rep">5–10 min</span></div>
+        <div class="move"><h3>Goblet squat</h3><p>One dumbbell. Chest up, heels down.</p><span class="rep">3 × 10</span></div>
+        <div class="move"><h3>Cable row</h3><p>Keep your shoulders away from your ears.</p><span class="rep">3 × 10</span></div>
+        <div class="move"><h3>Chest press or push-up</h3><p>Do knee push-ups if it is hard.</p><span class="rep">3 × 10</span></div>
+        <div class="move"><h3>Hip thrust</h3><p>Pause for a second at the top.</p><span class="rep">3 × 12</span></div>
+        <div class="move"><h3>Side plank</h3><p>Both sides.</p><span class="rep">2 × 20 sec</span></div>
+      </div>
+    </div>
+    <div role="tabpanel" id="salon5" aria-labelledby="stab5" hidden>
+      <div class="moves">
+        <div class="move"><h3>Easy walk</h3><p>In the park or by the sea, at a pleasant pace.</p><span class="rep">40 min</span></div>
+      </div>
+    </div>
+    <div role="tabpanel" id="salon6" aria-labelledby="stab6" hidden>
+      <div class="moves">
+        <div class="move"><h3>Rest</h3><p>Recover for the week ahead.</p><span class="rep">–</span></div>
+      </div>
+    </div>
     <p class="note">Do 8–12 reps of each exercise; the last two should be hard but with good form. Rest 60–90 seconds between sets. If you can lift a weight comfortably for two weeks, add about 5%. If you do not know a machine, ask a trainer at the gym to show you.</p>
   </section>
 
@@ -542,25 +596,27 @@ nav a.pill[aria-current="page"] { box-shadow: 0 0 0 3px color-mix(in srgb, var(-
 </div>
 <script>
 (function () {
-  var tabs = [].slice.call(document.querySelectorAll(".tab"));
-  function show(i) {
-    tabs.forEach(function (t, k) {
-      var on = k === i;
-      t.setAttribute("aria-selected", on ? "true" : "false");
-      t.tabIndex = on ? 0 : -1;
-      document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+  [].slice.call(document.querySelectorAll(".tabs")).forEach(function (box) {
+    var tabs = [].slice.call(box.querySelectorAll(".tab"));
+    function show(i) {
+      tabs.forEach(function (t, k) {
+        var on = k === i;
+        t.setAttribute("aria-selected", on ? "true" : "false");
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+      });
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function () { show(i); });
+      t.addEventListener("keydown", function (e) {
+        var j = -1;
+        if (e.key === "ArrowRight") j = (i + 1) % tabs.length;
+        if (e.key === "ArrowLeft") j = (i + tabs.length - 1) % tabs.length;
+        if (j >= 0) { show(j); tabs[j].focus(); }
+      });
     });
-  }
-  tabs.forEach(function (t, i) {
-    t.addEventListener("click", function () { show(i); });
-    t.addEventListener("keydown", function (e) {
-      var j = -1;
-      if (e.key === "ArrowRight") j = (i + 1) % tabs.length;
-      if (e.key === "ArrowLeft") j = (i + tabs.length - 1) % tabs.length;
-      if (j >= 0) { show(j); tabs[j].focus(); }
-    });
+    show(0);
   });
-  show(0);
 })();
 </script>
 <script>
