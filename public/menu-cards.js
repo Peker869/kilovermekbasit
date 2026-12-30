@@ -106,7 +106,8 @@
     return c;
   }
 
-  var PHOTOS = {};
+  var PHOTOS = {}, MEALPIC = {};
+  var mkey = function (t) { return t.toLowerCase().replace(/\s+/g, ' ').trim(); };
   function build() {
     document.querySelectorAll('.day dl').forEach(function (dl) {
       var wrap = el('div', 'mc-meals'), kids = Array.prototype.slice.call(dl.children);
@@ -115,7 +116,7 @@
         var items = text.split(',').map(function (x) { return x.trim(); }).filter(Boolean), comps = [], recs = [];
         items.forEach(function (it) { var m = match(it); if (m) { if (m.comp && comps.indexOf(m.comp) < 0) comps.push(m.comp); if (m.rid && recs.indexOf(m.rid) < 0) recs.push(m.rid); } });
         var ki = /sabah|breakfast/i.test(label) ? 0 : /öğle|lunch/i.test(label) ? 1 : /akşam|dinner/i.test(label) ? 2 : 3;
-        var photo = recs.length === 1 && comps.length <= 2 && PHOTOS[recs[0]] ? '/yemek/' + recs[0] + '.jpg' : null;
+        var photo = MEALPIC[mkey(text)] ? '/yemek/' + MEALPIC[mkey(text)] + '.jpg' : recs.length === 1 && comps.length <= 2 && PHOTOS[recs[0]] ? '/yemek/' + recs[0] + '.jpg' : null;
         var meal = el('article', 'mc-meal');
         meal.appendChild(tile(comps, ki, photo));
         var b = el('div', 'mc-body'); b.appendChild(el('div', 'mc-lab', label)); b.appendChild(el('div', 'mc-txt', text));
@@ -132,8 +133,10 @@
     });
   }
   function start() {
-    fetch('/yemek/liste.json').then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }).then(function (l) {
-      if (Array.isArray(l)) l.forEach(function (id) { PHOTOS[id] = 1; });
+    var get = function (u, fb) { return fetch(u).then(function (r) { return r.ok ? r.json() : fb; }).catch(function () { return fb; }); };
+    Promise.all([get('/yemek/liste.json', []), get('/yemek/eslesme.json', {})]).then(function (x) {
+      if (Array.isArray(x[0])) x[0].forEach(function (id) { PHOTOS[id] = 1; });
+      MEALPIC = (x[1] && x[1][EN ? 'en' : 'tr']) || {};
       build();
     });
   }
