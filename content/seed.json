@@ -50,64 +50,64 @@
   {
    "slug": "sekerli-icecekleri-uc-adimda-azaltmak",
    "title": "Şekerli içecekleri üç adımda azaltmak",
-   "summary": "Günde bir kutu gazlı içecek haftada yaklaşık bin kalori eder. Üç adımda azaltabilirsin.",
-   "body_html": "<p>Hepsini bir günde bırakmak zor olabilir. Önce miktarı yarıya indir: bir kutu yerine yarım kutu ya da küçük bir bardak.</p><p>İkinci adımda sade sodaya geç, içine limon ya da nane at. Birçok kişi için asıl alışkanlık gazın verdiği his ve soda bunu karşılıyor.</p><p>Çayda şekeri her hafta biraz azalt. Buzdolabında soğuk su hazır dursun, elinin altındaki şey içilir.</p>",
+   "summary": "Günde bir kutu gazlı içecek, haftada yaklaşık bin kalori demek. Üç adımda azaltabilirsin.",
+   "body_html": "<p>Hepsini bir günde bırakmaya çalışma. İlk hafta kutunun yarısını iç ya da küçük bir bardağa geç.</p><p>İkinci hafta sade soda dene, içine limon ya da nane at. Çoğu kişi gazın hissini özlüyor; soda onu veriyor.</p><p>Çayın şekerini de her hafta biraz kıs. Buzdolabında soğuk su dursun. Önünde ne varsa onu içersin.</p>",
    "reading_minutes": 3,
    "position": 0
   },
   {
    "slug": "tarti-mi-mezura-mi",
    "title": "Tartı mı, mezura mı?",
-   "summary": "Tartı günden güne oynar, bel çevresi daha yavaş değişir. İkisini haftada bir, yan yana yaz.",
-   "body_html": "<p>Kilo gün içinde su, tuz ve yemek miktarına göre bir iki kilo oynayabilir. Bu yüzden tek bir günün tartısı seni yanıltabilir.</p><p>Bel çevresi karın bölgesindeki yağı daha iyi gösterir. Haftada bir, aynı gün ve aynı saatte, göbek deliği hizasından ölç.</p><p>Kilon sabitken belin inceliyorsa kas kazanıp yağ kaybediyor olabilirsin. İki ölçüyü yan yana yazınca ne olduğunu daha net görürsün.</p>",
+   "summary": "Tartı günden güne oynar, bel çevresi daha yavaş değişir. İkisini haftada bir yan yana yaz.",
+   "body_html": "<p>Su, tuz ve son yediğin yemek yüzünden kilo gün içinde bir iki kilo oynayabilir. Tek günün tartısına bakıp moralini bozma.</p><p>Bel çevresi karın yağını daha iyi gösterir. Haftada bir, hep aynı gün ve saatte, göbek deliği hizasından ölç.</p><p>Kilon aynı kalıp belin inceliyorsa kas kazanıp yağ kaybediyor olabilirsin. İki rakamı yan yana yazarsan ne olduğunu anlamak kolaylaşır.</p>",
    "reading_minutes": 3,
    "position": 1
   },
   {
    "slug": "aksam-atistirmasini-azaltmak-icin-bes-ipucu",
    "title": "Akşam atıştırmasını azaltmak için beş ipucu",
-   "summary": "Akşam mutfağa gitme isteği çoğu zaman acıkmaktan çok alışkanlıktan gelir. Beş şey denenebilir.",
-   "body_html": "<p>Öğle yemeğinde yeterli protein ve sebze ye; akşama aç girmek atıştırmayı büyütür.</p><p>Akşam yemeğini tabağa mutfakta koy, tencereyi masaya getirme.</p><p>Yemekten sonra dişlerini fırçala; ağızdaki temiz his yeme isteğini azaltır.</p><p>Canın bir şey çektiğinde on dakika bekle ve bir bardak su ya da şekersiz çay iç.</p><p>Ekran karşısında yemeyi bırak; ne kadar yediğini fark etmek kolaylaşır.</p>",
+   "summary": "Akşam mutfağa gitmek çoğu zaman alışkanlık. Beş şey deneyebilirsin.",
+   "body_html": "<p>Öğle yemeğinde yeterince protein ve sebze ye. Akşama aç girersen atıştırma büyür.</p><p>Akşam yemeğini mutfakta tabağa koy, tencereyi masaya getirme.</p><p>Yemekten sonra dişlerini fırçala. Ağzın temizse bir şey yeme isteği azalır.</p><p>Canın bir şey çekerse on dakika bekle, bu arada su ya da şekersiz çay iç.</p><p>Ekran karşısında yemeyi bırak; ne kadar yediğini daha iyi fark edersin.</p>",
    "reading_minutes": 4,
    "position": 2
   },
   {
    "slug": "yuruyuse-baslamak-icin-uc-kural",
    "title": "Yürüyüşe başlamak için üç kural",
-   "summary": "Spor ayakkabını kapının önüne koy ve ilk haftada sadece gün sayısını hedefle.",
-   "body_html": "<p>Kural bir: süreyi değil, yürüdüğün gün sayısını say. On dakika da sayılır.</p><p>Kural iki: ayakkabıyı, giysiyi akşamdan hazırla. Karar vermek zorunda kalma.</p><p>Kural üç: yanına bir arkadaş, bir podcast ya da müzik al. Zaman daha hızlı geçer, ertesi gün tekrar çıkmak kolaylaşır.</p>",
+   "summary": "Spor ayakkabını kapının önüne koy. İlk hafta sadece kaç gün yürüdüğüne bak.",
+   "body_html": "<p>Birinci kural: süreyi değil, yürüdüğün gün sayısını say. On dakika da sayılır.</p><p>İkinci kural: ayakkabıyı ve kıyafeti akşamdan hazırla. Sabah karar vermen gerekmesin.</p><p>Üçüncü kural: yanına bir arkadaş ya da müzik al. Zaman geçer, ertesi gün tekrar çıkmak kolaylaşır.</p>",
    "reading_minutes": 3,
    "position": 3
   },
   {
    "slug": "hafta-sonu-disarida-yemek",
    "title": "Hafta sonu dışarıda yemek",
-   "summary": "Hafta sonu dışarıda yemek planı bozmak zorunda değil. Gitmeden önce üç şey yeter.",
-   "body_html": "<p>Gideceğin yerin menüsüne önceden bak ve ne alacağına evde karar ver.</p><p>Porsiyonu paylaş ya da yarım sipariş et. Yanında salata ve su iste.</p><p>Pazartesiyi ceza gününe çevirme. Sonraki öğünde normal planına dön, günün geri kalanını telafi etmeye çalışma.</p>",
+   "summary": "Hafta sonu dışarıda yemek planı bozmaz. Gitmeden önce üç şeye dikkat et.",
+   "body_html": "<p>Menüye önceden bak, ne alacağına evde karar ver.</p><p>Porsiyonu paylaş ya da yarım sipariş et. Yanına salata ve su iste.</p><p>Pazartesiyi ceza gününe çevirme. Bir sonraki öğünde normal planına dön, geçen öğünü telafi etmeye çalışma.</p>",
    "reading_minutes": 4,
    "position": 4
   },
   {
    "slug": "et-yemeden-doyurucu-ogun-nasil-kurulur",
    "title": "Et yemeden doyurucu öğün nasıl kurulur?",
-   "summary": "Etsiz bir öğünde doyuruculuk protein, lif ve yağın birlikte olmasından gelir.",
-   "body_html": "<p>Bir baklagil seç: mercimek, nohut ya da fasulye. Yanına bulgur ya da tam buğday ekmek ekle.</p><p>Yumurta, yoğurt ya da peynir proteini tamamlar. Yarım tabağı sebze yap.</p><p>Bir yemek kaşığı zeytinyağı ya da bir avuç ceviz yeter. Yağı fazla kaçırma.</p>",
+   "summary": "Etsiz bir öğünü doyurucu yapan şey protein, lif ve yağın bir arada olması.",
+   "body_html": "<p>Bir baklagille başla: mercimek, nohut ya da fasulye. Yanına bulgur ya da tam buğday ekmeği koy.</p><p>Yumurta, yoğurt ya da peynir proteini tamamlar. Tabağın yarısı sebze olsun.</p><p>Bir yemek kaşığı zeytinyağı ya da bir avuç ceviz yeter. Yağı fazla kaçırma.</p>",
    "reading_minutes": 4,
    "position": 5
   },
   {
    "slug": "ramazanda-dengeyi-korumak",
    "title": "Ramazanda dengeyi korumak",
-   "summary": "Oruçta öğün sayısı azalır ama tabağı iki kat doldurmak çözüm değil.",
-   "body_html": "<p>Sahurda yumurta, peynir, yulaf gibi uzun süre doyuran şeyler ye.</p><p>İftarda önce su ve çorba, ana yemeği yarım saat sonra al.</p><p>Ayrıntılar için <a href=\"ramazan.html\"><b>Ramazan ve bayram</b></a> sayfasına bak.</p>",
+   "summary": "Oruçta öğün sayısı azalır. Kalan öğünleri iki kat büyütmek çözüm olmaz.",
+   "body_html": "<p>Sahurda yumurta, peynir ya da yulaf gibi uzun süre tok tutanlar iyi gider.</p><p>İftarda önce su ve çorba iç, ana yemeği yarım saat sonra ye.</p><p>Ayrıntılar için Ramazan ve bayram sayfasına bak.</p>",
    "reading_minutes": 3,
    "position": 6
   },
   {
    "slug": "masa-basi-calisanlar-icin-kucuk-hareketler",
    "title": "Masa başı çalışanlar için küçük hareketler",
-   "summary": "Günün büyük kısmı oturarak geçiyorsa, ayrı bir spora vakit bulmak zor olabilir. Küçük molalar toplam hareketi artırır.",
-   "body_html": "<p>Saatte bir kalk, iki üç dakika yürü ya da esne.</p><p>Telefon görüşmelerini ayakta yap.</p><p>Öğle arasında on dakika dışarı çık.</p><p>Daha fazlası için <a href=\"ofis-seyahat.html\"><b>Ofiste ve seyahatte</b></a> sayfasına bak.</p>",
+   "summary": "Günün çoğu oturarak geçiyorsa ayrı spora vakit bulmak zor. Küçük molalar da hareketi artırır.",
+   "body_html": "<p>Saatte bir kalk, iki üç dakika yürü ya da esne.</p><p>Telefonla ayakta konuş. Öğle arasında on dakika dışarı çık.</p><p>Daha fazlası için Ofiste ve seyahatte sayfasına bak.</p>",
    "reading_minutes": 4,
    "position": 7
   }
@@ -116,88 +116,88 @@
   {
    "slug": "su-icme-aliskanligi-icin-uc-ipucu",
    "title": "Su içmeyi alışkanlık hâline getirmek",
-   "summary": "Gün içinde su içmeyi unutmak çok yaygın. Üç küçük ipucu işini kolaylaştırır.",
-   "body_html": "<p>Güne bir bardak suyla başla. Yatağın yanına ya da mutfağa dolu bir bardak koy; uyanınca ilk iş o olsun.</p><p>Yanında hep bir şişe taşı. Gözünün önünde duran su daha çok içilir. Masana, çantana ya da arabana bir şişe bırak.</p><p>Öğünlerden önce bir bardak su iç. Bu, hem günlük suyunu tamamlamana hem de daha dengeli yemene yardım edebilir.</p><p>İhtiyaç kişiye, havaya ve harekete göre değişir. Bir hastalığın varsa ne kadar içeceğini doktoruna sor.</p>",
+   "summary": "Gün içinde su içmeyi unutmak çok yaygın. Üç küçük ipucu yardımcı olur.",
+   "body_html": "<p>Güne bir bardak suyla başla. Yatağının yanına dolu bir bardak koy, uyanınca ilk iş onu iç.</p><p>Yanında hep bir şişe olsun; masana, çantana ya da arabana bırak. Gözünün önündeki su daha çok içilir.</p><p>Öğünlerden önce de bir bardak iç. Daha az yemene yardım edebilir.</p><p>İhtiyaç kişiye, havaya ve harekete göre değişir. Bir hastalığın varsa ne kadar içeceğini doktoruna sor.</p>",
    "reading_minutes": 3,
    "position": 8
   },
   {
    "slug": "porsiyonu-gozle-olcmek",
    "title": "Porsiyonu elinle nasıl ölçersin?",
-   "summary": "Terazi olmadan da porsiyonu yaklaşık ölçebilirsin. Elin her zaman yanında.",
-   "body_html": "<p>Avuç içi kadar protein: tavuk, balık, et, yumurta ya da baklagil. Bu, bir öğün için yaklaşık bir porsiyondur.</p><p>Yumruk kadar karbonhidrat: pilav, makarna, bulgur ya da patates. Yumruğunu aşmayan bir miktar iyi bir başlangıçtır.</p><p>İki avuç dolusu sebze: tabağın yarısını sebze yap. Sebze doyurur ve tabağı hafifletir.</p><p>Başparmak kadar yağ: zeytinyağı, ceviz ya da peynir. Elin büyüklüğü kişiye göre değiştiği için bu, kabaca bir rehberdir.</p>",
+   "summary": "Terazin yoksa elini kullan. Porsiyonu kabaca ölçmeye yeter.",
+   "body_html": "<p>Avuç içi kadar protein: tavuk, balık, et, yumurta ya da baklagil. Bir öğün için yaklaşık bir porsiyon.</p><p>Yumruk kadar karbonhidrat: pilav, makarna, bulgur ya da patates.</p><p>İki avuç dolusu sebze. Tabağın yarısı sebze olsun.</p><p>Başparmak kadar yağ: zeytinyağı, ceviz ya da peynir.</p><p>El büyüklüğü kişiden kişiye değiştiği için bu kaba bir rehber.</p>",
    "reading_minutes": 3,
    "position": 9
   },
   {
    "slug": "uyku-ve-kilo-iliskisi",
    "title": "Uyku ve kilo arasındaki bağ",
-   "summary": "Az uyuyunca daha çok acıkmak normal. Uykuyu düzene sokmak yemeyi de rahatlatır.",
-   "body_html": "<p>Uykusuz kalınca iştah çoğu kişide artar ve şekerli, yağlı şeyler daha çok çeker. Bu yüzden uyku, kilo planının bir parçasıdır.</p><p>Her gün aynı saatte yat ve aynı saatte kalk. Hafta sonu da saatini çok kaydırma.</p><p>Yatmadan bir saat önce ekranı bırak. Telefon ve televizyon uykuya dalmayı geciktirebilir.</p><p>Öğleden sonra kahveyi azalt, akşam ağır yemekten kaçın. Uyku sorunu uzun sürüyorsa doktora danış.</p>",
+   "summary": "Az uyuyunca daha çok acıkmak normal. Uykunu düzene sokmak yemeyi de rahatlatır.",
+   "body_html": "<p>Uykusuz kalınca çoğu kişinin iştahı artar, canı şekerli ve yağlı şeyler çeker. O yüzden uyku da kilo planının bir parçası.</p><p>Her gün aynı saatte yat, aynı saatte kalk; hafta sonu da çok kaydırma.</p><p>Yatmadan bir saat önce ekranı bırak. Öğleden sonra kahveyi azalt, akşam ağır yemekten kaçın.</p><p>Uyku sorunu uzun sürerse doktora danış.</p>",
    "reading_minutes": 3,
    "position": 10
   },
   {
    "slug": "pazar-alisverisi-listesi",
    "title": "Haftalık alışverişte nelere dikkat etmeli?",
-   "summary": "Düzgün bir alışveriş, haftanın yemek planının yarısıdır. Eve ne girerse o yenir.",
-   "body_html": "<p>Listeyle git. Evdeki buzdolabına ve dolaba bakıp eksikleri yaz. Listede olmayanı sepete atma.</p><p>Tok karnına alışverişe çık. Aç gidince hazır atıştırmalıklar daha çekici görünür.</p><p>Önce sebze, meyve, yumurta, süt ürünleri, baklagil ve et reyonuna bak. Market genelde bu ürünleri kenarlara koyar.</p><p>Paketli ürünlerde etiketi oku. İçindeki şeker ve tuz miktarına bak, kısa içerik listesi olanı seç.</p><p>Atıştırmalığı az al. Evde yoksa gece mutfağa gitmek de zorlaşır.</p>",
+   "summary": "Alışveriş yemek planının yarısı. Eve ne girerse o yenir.",
+   "body_html": "<p>Listeyle git. Gitmeden dolabı ve buzdolabını kontrol edip eksikleri yaz, listede olmayanı sepete atma.</p><p>Tok karnına alışveriş yap. Açken hazır atıştırmalıklar daha cazip görünür.</p><p>İlk önce sebze, meyve, yumurta, süt ürünleri, baklagil ve et reyonuna bak. Market bunları genelde kenarlara koyar.</p><p>Paketli üründe etiketi oku; şeker ve tuza bak, içerik listesi kısa olanı seç.</p><p>Atıştırmalığı az al. Evde yoksa gece mutfağa gitmek de zorlaşır.</p>",
    "reading_minutes": 4,
    "position": 11
   },
   {
    "slug": "akilli-atistirmalik-secimi",
    "title": "Akıllı atıştırmalık nasıl seçilir?",
-   "summary": "Atıştırmak yasak değil. Tok tutan ve doyuran bir şey seçmek yeter.",
-   "body_html": "<p>Yanında protein olsun: yoğurt, haşlanmış yumurta, peynir ya da bir avuç kuruyemiş. Protein seni daha uzun süre tok tutar.</p><p>Lifli bir şey ekle: meyve, çiğ sebze ya da tam tahıllı bir dilim ekmek. Lif de doygunluğa yardım eder.</p><p>Porsiyonu paketten değil, tabaktan ye. Torbadan yemek ne kadar yediğini unutturur; bir avuç kadarını tabağa ya da kaseye koy.</p><p>Gerçekten aç mısın, yoksa canın mı sıkıldı? Önce bir bardak su iç, on dakika bekle. Hâlâ açsan atıştır.</p>",
+   "summary": "Atıştırmak yasak değil. Tok tutan bir şey seçmen yeter.",
+   "body_html": "<p>Yanında protein olsun: yoğurt, haşlanmış yumurta, peynir ya da bir avuç kuruyemiş. Daha uzun süre tok tutar.</p><p>Bir de lifli bir şey ekle: meyve, çiğ sebze ya da bir dilim tam tahıllı ekmek.</p><p>Porsiyonu torbadan değil tabaktan ye. Torbadan yerken ne kadar yediğini unutursun; bir avuç kadarını kaseye koy.</p><p>Atıştırmadan önce kendine sor: gerçekten aç mıyım, yoksa canım mı sıkıldı? Bir bardak su iç, on dakika bekle. Hâlâ açsan ye.</p>",
    "reading_minutes": 3,
    "position": 12
   },
   {
    "slug": "platoyu-asmak",
    "title": "Kilo vermek yavaşlayınca ne yapmalı?",
-   "summary": "Bir süre sonra tartının yavaşlaması çok yaygın. Panik yapmadan birkaç şeye bakabilirsin.",
-   "body_html": "<p>Önce süreye bak. Bir iki hafta yerinde saymak normaldir. Tek bir tartı değerine değil, birkaç haftalık eğilime bak.</p><p>Tartının yanında mezurayı kullan. Bel çevren inerken kilo yerinde duruyor olabilir.</p><p>Porsiyonlar zamanla büyüyebilir. Bir hafta boyunca ne yediğini yaz ve öğünleri yeniden gözden geçir.</p><p>Hareketi biraz artır, uykuya dikkat et. Birkaç hafta sonra da değişiklik yoksa planını birlikte gözden geçirelim.</p>",
+   "summary": "Bir süre sonra tartının yavaşlaması çok yaygın. Telaşlanmadan birkaç şeye bakabilirsin.",
+   "body_html": "<p>Önce süreye bak. Bir iki hafta yerinde saymak normal. Tek bir tartıya değil, son birkaç haftanın gidişine bak.</p><p>Tartının yanında mezurayı da kullan. Kilo durur ama bel inebilir.</p><p>Porsiyonlar zamanla büyümüş olabilir. Bir hafta ne yediğini yaz ve öğünlere yeniden bak.</p><p>Hareketi biraz artır, uykuna dikkat et.</p><p>Birkaç hafta sonra hâlâ değişiklik yoksa planına birlikte bakalım.</p>",
    "reading_minutes": 3,
    "position": 13
   },
   {
    "slug": "yavas-yemek",
    "title": "Yavaş yemek neden işe yarar?",
-   "summary": "Doyduğunu fark etmen yaklaşık yirmi dakika sürer. Yavaş yemek buna zaman tanır.",
-   "body_html": "<p>Bedenin doyma sinyalini göndermesi biraz zaman alır. Hızlı yersen sinyal gelmeden fazla yemiş olursun.</p><p>Her lokmadan sonra çatalı bırak. Bu küçük alışkanlık hızını kendiliğinden düşürür.</p><p>İyice çiğne ve tadına bak. Bir öğünü yirmi dakikaya yaymayı dene.</p><p>Telefonu ve televizyonu kapat. Ekrana bakarak yemek ne kadar yediğini fark etmeni zorlaştırır.</p>",
+   "summary": "Doyduğunu anlaman yaklaşık yirmi dakika sürer. Yavaş yersen bu süreyi tanımış olursun.",
+   "body_html": "<p>Beden doyma sinyalini biraz geç gönderir. Hızlı yersen sinyal gelmeden fazlasını yemiş olursun.</p><p>Her lokmadan sonra çatalı bırak. Hızın kendiliğinden düşer.</p><p>İyi çiğne, tadına bak. Bir öğünü yirmi dakikaya yaymayı dene.</p><p>Telefonu ve televizyonu kapat. Ekrana bakarak yerken ne kadar yediğini fark etmek zorlaşır.</p>",
    "reading_minutes": 3,
    "position": 14
   },
   {
    "slug": "stres-ve-duygusal-yeme",
    "title": "Canın sıkılınca yemek: duygusal yeme",
-   "summary": "Herkes zaman zaman duygularıyla yer. Fark etmek, değiştirmenin ilk adımıdır.",
-   "body_html": "<p>Önce fark et: aç mısın, yoksa stresli, yorgun ya da canın mı sıkılıyor? Açlık yavaş gelir, duygusal yeme birden gelir.</p><p>Yemeden önce on dakika bekle. Bir bardak su iç, kısa bir yürüyüş yap ya da birine mesaj at.</p><p>Evde en çok yediğin şeyleri gözden uzak tut. Bulması zor olan şey daha az yenir.</p><p>Yemek dışında seni rahatlatan bir şey bul: müzik, nefes egzersizi, kısa bir yürüyüş.</p><p>Kontrolünü kaybettiğini hissediyorsan ya da bu çok sıklaşıyorsa bir uzmandan destek al.</p>",
+   "summary": "Herkes bazen duygularıyla yer. Önce fark etmek gerekiyor.",
+   "body_html": "<p>Önce kendine sor: aç mıyım, yoksa stresli, yorgun ya da canım sıkkın mı? Açlık yavaş gelir, duygusal yeme birdenbire.</p><p>Yemeden önce on dakika bekle. Bir bardak su iç, kısa bir yürüyüşe çık ya da birine mesaj at.</p><p>En çok yediğin şeyleri gözden uzak tut. Bulması zor olan daha az yenir.</p><p>Yemek dışında rahatlatan bir şey bul: müzik, nefes egzersizi, yürüyüş.</p><p>Kontrolü kaybettiğini hissediyorsan ya da sık oluyorsa bir uzmandan destek al.</p>",
    "reading_minutes": 4,
    "position": 15
   },
   {
    "slug": "kahvalti-icin-doyurucu-secenekler",
    "title": "Doyurucu bir kahvaltı nasıl kurulur?",
-   "summary": "Sabahı protein ve lifle başlamak öğlene kadar tok kalmana yardım edebilir.",
-   "body_html": "<p>Proteinle başla: yumurta, peynir, yoğurt ya da süt. Protein seni daha uzun süre tok tutar.</p><p>Lif ekle: salatalık, domates, yeşillik, meyve ya da tam tahıllı ekmek. Lif de doygunluğa yardım eder.</p><p>Şekerli ve hamurlu şeyleri azalt. Simit, poğaça ve reçel sabahı hızlı yükseltip çabuk acıktırabilir.</p><p>Kahvaltıyı hazır bekletme, bir gece önce planla. Hazır duran sağlıklı seçenek, acele sabahta işini kolaylaştırır.</p>",
+   "summary": "Güne protein ve lifle başlamak öğlene kadar tok kalmana yardım edebilir.",
+   "body_html": "<p>Proteinle başla: yumurta, peynir, yoğurt ya da süt. Daha uzun süre tok tutar.</p><p>Üstüne lif ekle: salatalık, domates, yeşillik, meyve ya da tam tahıllı ekmek.</p><p>Şekerli ve hamurlu şeyleri azalt. Simit, poğaça ve reçel kan şekerini çabuk yükseltir, kısa sürede yeniden acıkabilirsin.</p><p>Kahvaltıyı bir gece önceden planla. Acele sabahta hazır duran sağlıklı bir şey işini kolaylaştırır.</p>",
    "reading_minutes": 3,
    "position": 16
   },
   {
    "slug": "haftalik-yemek-hazirligi",
    "title": "Haftalık yemek hazırlığı: yarım günde bir hafta",
-   "summary": "Pazar günü bir saat ayırmak, hafta içi acıkınca hazır yemeğe koşmanı azaltır.",
-   "body_html": "<p>Bir pazar saati ayır. Hepsini yapmana gerek yok; sadece temel parçaları hazırla.</p><p>Bir protein pişir: tavuk, köfte, haşlanmış yumurta ya da mercimek. Üç dört güne yeter.</p><p>Bir tahıl ve bir sebze hazırla: bulgur ya da pilav, fırında sebze ya da yıkanmış salata malzemeleri.</p><p>Kapaklı kaplara öğün öğün böl. Buzdolabında üç dört gün, dondurucuda daha uzun durur.</p><p>Soğuk saklama kurallarına dikkat et: pişen yemeği iki saat içinde buzdolabına koy.</p>",
+   "summary": "Pazar günü bir saat ayırırsan hafta içi hazır yemeğe daha az koşarsın.",
+   "body_html": "<p>Pazar günü bir saat ayır. Hepsini pişirmene gerek yok; temel parçaları hazırla.</p><p>Bir protein pişir: tavuk, köfte, haşlanmış yumurta ya da mercimek. Üç dört güne yeter.</p><p>Bir tahıl ve bir sebze ekle: bulgur ya da pilav, fırında sebze ya da yıkanmış salata malzemesi.</p><p>Kapaklı kaplara öğün öğün böl. Buzdolabında üç dört gün durur, dondurucuda daha uzun.</p><p>Pişen yemeği iki saat içinde buzdolabına koy.</p>",
    "reading_minutes": 4,
    "position": 17
   },
   {
    "slug": "tatli-isteginde-ne-yapmali",
    "title": "Tatlı isteği geldiğinde ne yapmalı?",
-   "summary": "Tatlı isteği normaldir. Yasaklamak yerine yönetmek daha kolay.",
-   "body_html": "<p>Önce düzenli ye. Uzun süre aç kalmak tatlı isteğini artırabilir. Öğünleri atlama.</p><p>Bir bardak su iç ve on dakika bekle. İstek çoğu zaman geçer ya da hafifler.</p><p>İstersen küçük bir porsiyon ye: iki kare çikolata, bir meyve ya da bir kase yoğurt ve bal. Tabağa koy, paketten yeme.</p><p>Eve çok tatlı alma. Gözünün önünde olmayan şey daha az akla gelir.</p>",
+   "summary": "Tatlı isteği normal. Yasaklamak yerine yönetmek daha kolay.",
+   "body_html": "<p>Önce düzenli ye. Uzun süre aç kalmak tatlı isteğini artırabilir, bu yüzden öğün atlama.</p><p>İstek gelince bir bardak su iç ve on dakika bekle. Çoğu zaman hafifler.</p><p>Yine de istiyorsan küçük bir porsiyon ye: iki kare çikolata, bir meyve ya da bir kase yoğurt ve bal. Tabağa koy, paketten yeme.</p><p>Eve çok tatlı alma. Gözünün önünde olmayan şey daha az akla gelir.</p>",
    "reading_minutes": 3,
    "position": 18
   },
@@ -205,7 +205,7 @@
    "slug": "mezura-dogru-kullanma",
    "title": "Mezurayı doğru kullanmak",
    "summary": "Aynı yerden, aynı şekilde ölçersen haftalık değişimi güvenle görürsün.",
-   "body_html": "<p>Ayakta, rahat nefes alırken ölç. Mezurayı göbek deliği hizasından yere paralel sar.</p><p>Sıkma, karnını içeri çekme. Mezura cildi çökertmesin; sadece dokunsun.</p><p>Her seferinde aynı saatte ölç. Sabah, kahvaltıdan önce iyi bir zamandır.</p><p>Haftada bir ölç ve yaz. Bir iki cm oynama normaldir; üç dört haftalık eğilime bak.</p>",
+   "body_html": "<p>Ayakta, rahat nefes alırken ölç. Mezurayı göbek deliği hizasından, yere paralel sar.</p><p>Sıkma, karnını da içeri çekme. Mezura cildi çökertmesin, sadece dokunsun.</p><p>Her seferinde aynı saatte ölç; sabah kahvaltıdan önce iyi bir zaman.</p><p>Haftada bir ölç ve yaz. Bir iki cm oynaması normal, üç dört haftalık gidişe bak.</p>",
    "reading_minutes": 3,
    "position": 19
   }
