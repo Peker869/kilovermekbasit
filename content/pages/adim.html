@@ -456,12 +456,12 @@ nav a.pill[aria-current="page"] { box-shadow: 0 0 0 3px color-mix(in srgb, var(-
     <p class="section-intro">Şimdi günde kaç adım attığını ve nereye varmak istediğini yaz. Sana yumuşak bir haftalık plan çıkar.</p>
     <div class="pgrid">
       <form class="fields" id="sf" onsubmit="return false">
-        <label for="a-now">Şimdiki günlük adım<input id="a-now" type="number" inputmode="numeric" min="0" max="40000" step="100" value="3000"></label>
-        <label for="a-goal">Günlük adım hedefi<input id="a-goal" type="number" inputmode="numeric" min="1000" max="40000" step="100" value="8000"></label>
+        <label for="a-now">Şimdiki günlük adım<input id="a-now" type="number" inputmode="numeric" min="0" max="40000" step="100"></label>
+        <label for="a-goal">Günlük adım hedefi<input id="a-goal" type="number" inputmode="numeric" min="1000" max="40000" step="100"></label>
         <label for="a-pace">Haftalık artış
           <select id="a-pace"><option value="500">Yumuşak (haftada +500 adım)</option><option value="1000" selected>Dengeli (haftada +1.000 adım)</option><option value="1500">Hızlı (haftada +1.500 adım)</option></select>
         </label>
-        <p class="example">Alanlardaki değerler örnektir. Kendi bilgilerini yazınca sonuçlar anında değişir.</p>
+        <p class="example">Bilgilerini yazınca sonuçlar burada anında görünür.</p>
       </form>
       <div class="results" aria-live="polite">
         <div class="res"><div class="label">Hedefe kaç hafta</div><div class="big"><span id="a-wk">–</span><small>hafta</small></div><div class="desc" id="a-wkd"></div></div>

@@ -456,7 +456,7 @@ nav a.pill[aria-current="page"] { box-shadow: 0 0 0 3px color-mix(in srgb, var(-
     <p class="section-intro">Kilonu ve hareket düzenini yaz, tahmini aralığı gör. Bu bir hedef değil, başlangıç noktasıdır.</p>
     <div class="pgrid">
       <form class="fields" id="hf" onsubmit="return false">
-        <label for="h-kilo">Kilo <span class="unit">(kg)</span><input id="h-kilo" type="number" inputmode="decimal" min="30" max="300" step="0.1" value="82"></label>
+        <label for="h-kilo">Kilo <span class="unit">(kg)</span><input id="h-kilo" type="number" inputmode="decimal" min="30" max="300" step="0.1"></label>
         <label for="h-akt">Hareket düzeni
           <select id="h-akt">
             <option value="0">Çok az hareket</option>
@@ -465,11 +465,11 @@ nav a.pill[aria-current="page"] { box-shadow: 0 0 0 3px color-mix(in srgb, var(-
             <option value="3">Çok hareket (haftada 6–7 gün)</option>
           </select>
         </label>
-        <label for="h-spor">Günlük egzersiz süresi <span class="unit">(dakika)</span><input id="h-spor" type="number" inputmode="numeric" min="0" max="300" step="5" value="30"></label>
+        <label for="h-spor">Günlük egzersiz süresi <span class="unit">(dakika)</span><input id="h-spor" type="number" inputmode="numeric" min="0" max="300" step="5"></label>
         <label for="h-sicak">Hava
           <select id="h-sicak"><option value="0" selected>Normal</option><option value="1">Sıcak (yaz, sıcak ortam)</option></select>
         </label>
-        <p class="example">Alanlardaki değerler örnektir. Kendi bilgilerini yazınca sonuçlar anında değişir.</p>
+        <p class="example">Bilgilerini yazınca sonuçlar burada anında görünür.</p>
       </form>
       <div class="results" aria-live="polite">
         <div class="res"><div class="label">Protein</div><div class="big"><span id="p-g">–</span><small>g / gün</small></div><div class="desc" id="p-d"></div></div>
@@ -478,7 +478,7 @@ nav a.pill[aria-current="page"] { box-shadow: 0 0 0 3px color-mix(in srgb, var(-
     </div>
     <h2 style="font-size:26px;margin-top:48px">Nasıl hesaplanıyor?</h2>
     <p class="section-intro">Protein için vücut ağırlığının kilosu başına 0,8 gram, genel yetişkin için kabul edilen alt sınırdır. Hareket arttıkça aralık yukarı çıkar: az harekette 0,8–1,0, orta harekette 1,0–1,2, çok harekette 1,2–1,6 gram. Su için kilo başına yaklaşık 30–35 ml esas alınır; her 30 dakikalık egzersize 350 ml, sıcak havada yaklaşık 500 ml eklenir. Yiyeceklerdeki su ve çay da sayılır.</p>
-    <p class="warn">Böbrek rahatsızlığın, kalp yetmezliğin ya da doktorunun sıvı ya da protein sınırlaması varsa bu sayıları kullanma; doktorunun önerisine uy.</p>
+    <p class="warn">Böbrek rahatsızlığın, kalp yetmezliğin ya da doktorunun sıvı ya da protein sınırlaması varsa bu sayıları kullanma; bana danışmanı tavsiye ederim.</p>
   </section>
   </main>
   <a class="next" href="takip.html"><div><span>Sıradaki</span><b>Haftalık takip</b></div><i aria-hidden="true">→</i></a>

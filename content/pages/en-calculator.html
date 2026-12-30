@@ -456,7 +456,7 @@ nav a.pill[aria-current="page"] { box-shadow: 0 0 0 3px color-mix(in srgb, var(-
     <p class="section-intro">Enter your weight and how active you are, and see an estimated range. It is not a target. It is a starting point.</p>
     <div class="pgrid">
       <form class="fields" id="hf" onsubmit="return false">
-        <label for="h-kilo">Weight <span class="unit">(kg)</span><input id="h-kilo" type="number" inputmode="decimal" min="30" max="300" step="0.1" value="82"></label>
+        <label for="h-kilo">Weight <span class="unit">(kg)</span><input id="h-kilo" type="number" inputmode="decimal" min="30" max="300" step="0.1"></label>
         <label for="h-akt">Activity level
           <select id="h-akt">
             <option value="0">Very little activity</option>
@@ -465,11 +465,11 @@ nav a.pill[aria-current="page"] { box-shadow: 0 0 0 3px color-mix(in srgb, var(-
             <option value="3">High activity (6–7 days a week)</option>
           </select>
         </label>
-        <label for="h-spor">Daily exercise time <span class="unit">(minutes)</span><input id="h-spor" type="number" inputmode="numeric" min="0" max="300" step="5" value="30"></label>
+        <label for="h-spor">Daily exercise time <span class="unit">(minutes)</span><input id="h-spor" type="number" inputmode="numeric" min="0" max="300" step="5"></label>
         <label for="h-sicak">Weather
           <select id="h-sicak"><option value="0" selected>Normal</option><option value="1">Hot (summer, hot surroundings)</option></select>
         </label>
-        <p class="example">The values in the fields are examples. When you enter your own details, the results change straight away.</p>
+        <p class="example">Enter your details and the results appear here straight away.</p>
       </form>
       <div class="results" aria-live="polite">
         <div class="res"><div class="label">Protein</div><div class="big"><span id="p-g">–</span><small>g / day</small></div><div class="desc" id="p-d"></div></div>
@@ -478,7 +478,7 @@ nav a.pill[aria-current="page"] { box-shadow: 0 0 0 3px color-mix(in srgb, var(-
     </div>
     <h2 style="font-size:26px;margin-top:48px">How is it calculated?</h2>
     <p class="section-intro">For protein, 0.8 grams per kilo of body weight is the accepted lower limit for a general adult. The range goes up as you move more: 0.8–1.0 with little activity, 1.0–1.2 with moderate activity and 1.2–1.6 grams with high activity. For water, about 30–35 ml per kilo is used. We add 350 ml for every 30 minutes of exercise and about 500 ml in hot weather. Water in food and tea count too.</p>
-    <p class="warn">If you have a kidney condition, heart failure, or your doctor has limited your fluids or protein, do not use these numbers. Follow your doctor's advice.</p>
+    <p class="warn">If you have a kidney condition, heart failure, or your doctor has limited your fluids or protein, do not use these numbers. I recommend that you consult me first.</p>
   </section>
   </main>
   <a class="next" href="en-tracking.html"><div><span>Next</span><b>Weekly tracking</b></div><i aria-hidden="true">→</i></a>

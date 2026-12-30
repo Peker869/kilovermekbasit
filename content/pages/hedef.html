@@ -456,12 +456,12 @@ nav a.pill[aria-current="page"] { box-shadow: 0 0 0 3px color-mix(in srgb, var(-
     <p class="section-intro">Şimdiki kilonu ve hedefini yaz, sakin ve gerçekçi bir süre gör. Bu bir tahmindir, söz değildir.</p>
     <div class="pgrid">
       <form class="fields" id="gf" onsubmit="return false">
-        <label for="g-now">Şimdiki kilo <span class="unit">(kg)</span><input id="g-now" type="number" inputmode="decimal" min="30" max="300" step="0.1" value="86"></label>
-        <label for="g-goal">Hedef kilo <span class="unit">(kg)</span><input id="g-goal" type="number" inputmode="decimal" min="30" max="300" step="0.1" value="78"></label>
+        <label for="g-now">Şimdiki kilo <span class="unit">(kg)</span><input id="g-now" type="number" inputmode="decimal" min="30" max="300" step="0.1"></label>
+        <label for="g-goal">Hedef kilo <span class="unit">(kg)</span><input id="g-goal" type="number" inputmode="decimal" min="30" max="300" step="0.1"></label>
         <label for="g-pace">Hız
           <select id="g-pace"><option value="0.0025">Yavaş (haftada vücut ağırlığının yaklaşık %0,25’i)</option><option value="0.005" selected>Dengeli (haftada yaklaşık %0,5)</option><option value="0.0075">Hızlı (haftada yaklaşık %0,75)</option></select>
         </label>
-        <p class="example">Alanlardaki değerler örnektir. Kendi bilgilerini yazınca sonuçlar anında değişir.</p>
+        <p class="example">Bilgilerini yazınca sonuçlar burada anında görünür.</p>
       </form>
       <div class="results" aria-live="polite">
         <div class="res"><div class="label">Verilecek kilo</div><div class="big"><span id="g-kg">–</span><small>kg</small></div><div class="desc" id="g-kgd"></div></div>
@@ -470,7 +470,7 @@ nav a.pill[aria-current="page"] { box-shadow: 0 0 0 3px color-mix(in srgb, var(-
     </div>
     <h2 style="font-size:26px;margin-top:48px">Nasıl hesaplanıyor?</h2>
     <p class="section-intro">Haftalık verilecek kilo, vücut ağırlığının belli bir oranıdır: %0,25, %0,5 ya da %0,75. Verilecek kilo bu haftalık değere bölünür. Haftada yaklaşık %0,5 hız çoğu zaman dengeli ve sürdürülebilir olarak anlatılır. Gerçekte ilerleme düz bir çizgi değildir; bazı haftalar daha çok, bazı haftalar hiç kilo verilmez. Bu yüzden haftalık mezura ölçümü iyi bir yardımcıdır.</p>
-    <p class="warn">On sekiz yaşın altındaysan, gebeysen, emziriyorsan ya da bir rahatsızlığın varsa bu sayıları kullanma; doktorunun önerisine uy.</p>
+    <p class="warn">On sekiz yaşın altındaysan, gebeysen, emziriyorsan ya da bir rahatsızlığın varsa bu sayıları kullanma; bana danışmanı tavsiye ederim.</p>
   </section>
   </main>
   <a class="next" href="adim.html"><div><span>Sıradaki</span><b>Adım planı</b></div><i aria-hidden="true">→</i></a>
