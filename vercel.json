@@ -1,8 +1,12 @@
 {
-  "functions": { "api/site.js": { "includeFiles": "content/**" }, "api/admin.js": { "includeFiles": "content/pages/**" }, "api/randevu.js": { "includeFiles": "content/seed.json" } },
+  "functions": { "api/site.js": { "includeFiles": "content/**" }, "api/admin.js": { "includeFiles": "content/**" }, "api/randevu.js": { "includeFiles": "content/seed.json" } },
   "rewrites": [
     { "source": "/admin", "destination": "/admin/index.html" },
     { "source": "/img/:id", "destination": "/api/site?img=:id" },
+    { "source": "/vid/:id", "destination": "/api/site?vid=:id" },
+    { "source": "/videolar.json", "destination": "/api/site?p=__videos" },
+    { "source": "/yazi/:slug", "destination": "/api/site?post=:slug&lang=tr" },
+    { "source": "/article/:slug", "destination": "/api/site?post=:slug&lang=en" },
     { "source": "/robots.txt", "destination": "/api/site?p=__robots" },
     { "source": "/sitemap.xml", "destination": "/api/site?p=__sitemap" },
     { "source": "/api/admin/:action", "destination": "/api/admin?a=:action" },
@@ -15,6 +19,8 @@
       { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
       { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
       { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" } ] },
+    { "source": "/og/(.*)", "headers": [ { "key": "Cache-Control", "value": "public, max-age=86400" } ] },
+    { "source": "/video/(.*)", "headers": [ { "key": "Cache-Control", "value": "public, max-age=86400" } ] },
     { "source": "/api/(.*)", "headers": [ { "key": "X-Robots-Tag", "value": "noindex, nofollow" } ] },
     { "source": "/admin(.*)", "headers": [
       { "key": "X-Robots-Tag", "value": "noindex, nofollow" },
