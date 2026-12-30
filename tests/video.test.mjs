@@ -55,3 +55,17 @@ test('randevu takvimi: kapalı gün, dolu gün ve saat kısıtı', async () => {
   assert.ok((await (await fetch(base + '/api/randevu')).json()).full.includes(d3));
   assert.equal((await post(d4, 'saat fark etmez')).status, 200);
 });
+
+test('e-posta listesi: kayıt, tekrar, doğrulama, admin listeleme ve silme', async () => {
+  const post = (b) => fetch(base + '/api/abone', { method: 'POST', headers: { 'Content-Type': 'application/json', Origin: base }, body: JSON.stringify(b) });
+  assert.equal((await post({ email: 'bozuk', kvkk: true })).status, 400);
+  assert.equal((await post({ email: 'a@example.com', kvkk: false })).status, 400);
+  assert.equal((await post({ email: 'Ali@Example.com', kvkk: true, lang: 'en' })).status, 200);
+  assert.equal((await post({ email: 'ali@example.com', kvkk: true })).status, 200);      // tekrar: yine 200, çift kayıt yok
+  assert.equal((await post({ email: 'bot@example.com', kvkk: true, website: 'x' })).status, 200);
+  const L = await (await A('/api/admin/subscribers')).json();
+  assert.equal(L.items.length, 1); assert.equal(L.items[0].email, 'ali@example.com'); assert.equal(L.items[0].lang, 'en');
+  assert.equal((await fetch(base + '/api/admin/subscribers')).status, 401);
+  assert.equal((await A('/api/admin/subscriber?id=' + L.items[0].id, 'DELETE')).status, 200);
+  for (const [p, re] of [['/blog', /Yeni yazı ve ipuçları/], ['/en-blog', /New posts and tips/], ['/', /Listeye katıl/], ['/hesaplayici', /^(?![\s\S]*class="abone")/]]) assert.match(await (await fetch(base + p)).text(), re, p);
+});

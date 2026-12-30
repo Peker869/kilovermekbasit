@@ -68,7 +68,7 @@ function showLogin(msg) {
 }
 
 /* ---------- İskelet ---------- */
-const TABS = [['randevu', 'Randevular', tabAppointments], ['paket', 'Paketler', tabPackages], ['blog', 'Blog', tabPosts], ['sayfa', 'Sayfalar', tabPages], ['gorsel', 'Görseller', tabMedia], ['video', 'Videolar', tabVideos], ['takvim', 'Takvim', tabCalendar]];
+const TABS = [['randevu', 'Randevular', tabAppointments], ['paket', 'Paketler', tabPackages], ['blog', 'Blog', tabPosts], ['sayfa', 'Sayfalar', tabPages], ['gorsel', 'Görseller', tabMedia], ['video', 'Videolar', tabVideos], ['takvim', 'Takvim', tabCalendar], ['liste', 'E-posta listesi', tabSubscribers]];
 let current = 'randevu';
 
 async function start() {
@@ -305,11 +305,11 @@ async function tabVideos(root) {
         h('label', {}, 'MP4 / WebM dosyası (en fazla 3 MB)', file),
         h('p', { class: 'mut' }, 'ya da'),
         h('label', {}, 'Video bağlantısı', link), saveLink),
-      items.length ? items.map((v) => {
+      ...(items.length ? items.map((v) => {
         const del = h('button', { class: 'b danger', type: 'button' }, 'Sil');
         askDelete(del, 'video', async () => { await api('video', { method: 'DELETE', query: { id: v.id } }); toast('Silindi'); await draw(); });
         return h('div', { class: 'card' }, h('strong', {}, v.title), h('div', { class: 'mut', style: 'word-break:break-all;margin:4px 0' }, v.kind === 'file' ? 'Yüklenen dosya · ' + (v.size / 1048576).toFixed(1) + ' MB' : v.src), del);
-      }) : h('p', { class: 'mut' }, 'Henüz admin’den eklenmiş video yok. Sitede hazır olan 16 video (Türkçe ve İngilizce) bunlardan ayrıdır; aynı yazıya buradan video eklersen o önceliklidir.'));
+      }) : [h('p', { class: 'mut' }, 'Henüz admin’den eklenmiş video yok. Sitede hazır olan 16 video (Türkçe ve İngilizce) bunlardan ayrıdır; aynı yazıya buradan video eklersen o önceliklidir.')]));
   }
   await draw();
 }
@@ -345,6 +345,35 @@ async function tabCalendar(root) {
       h('label', {}, 'Formda görünecek kısa not (isteğe bağlı)', note),
       h('strong', {}, 'Kapalı günler (tatil, izin)'), h('div', { style: 'display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0' }, cd, addC), list,
       save));
+}
+
+/* ---------- E-posta listesi ---------- */
+async function tabSubscribers(root) {
+  async function draw() {
+    const { items } = await api('subscribers');
+    const emails = items.map((x) => x.email);
+    const copy = h('button', { class: 'b primary', type: 'button' }, 'Tüm adresleri kopyala');
+    copy.addEventListener('click', guard(async () => {
+      try { await navigator.clipboard.writeText(emails.join(', ')); toast('Kopyalandı'); }
+      catch { ta.select(); toast('Kutudaki metni kopyala (Ctrl+C)', true); }
+    }));
+    const csv = h('button', { class: 'b', type: 'button' }, 'CSV indir');
+    csv.addEventListener('click', () => {
+      const body = 'e-posta,dil,tarih\n' + items.map((x) => [x.email, x.lang, x.created_at].map((v) => '"' + String(v).replace(/"/g, '""') + '"').join(',')).join('\n');
+      const a = h('a', { href: URL.createObjectURL(new Blob(['\ufeff' + body], { type: 'text/csv;charset=utf-8' })), download: 'e-posta-listesi.csv' });
+      document.body.appendChild(a); a.click(); a.remove();
+    });
+    const ta = h('textarea', { readonly: '', rows: '3', style: 'width:100%' }, emails.join(', '));
+    root.replaceChildren(h('h2', {}, 'E-posta listesi (' + items.length + ')'),
+      h('p', { class: 'mut' }, 'Blog ve ana sayfadaki formdan katılanlar. Yazı göndermek için adresleri kopyalayıp e-posta uygulamanda “Gizli (BCC)” alanına yapıştır; böylece kimse başkasının adresini görmez. Biri çıkarılmak isterse aşağıdan sil.'),
+      h('div', { style: 'display:flex;gap:8px;flex-wrap:wrap;margin:10px 0' }, copy, csv), items.length ? ta : '',
+      ...(items.length ? items.map((x) => {
+        const del = h('button', { class: 'b danger', type: 'button' }, 'Sil');
+        askDelete(del, 'abone', async () => { await api('subscriber', { method: 'DELETE', query: { id: x.id } }); toast('Silindi'); await draw(); });
+        return h('div', { class: 'card', style: 'display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap' }, h('div', {}, h('strong', { style: 'word-break:break-all' }, x.email), h('div', { class: 'mut' }, (x.lang === 'en' ? 'İngilizce sayfa · ' : 'Türkçe sayfa · ') + x.created_at.slice(0, 10))), del);
+      }) : [h('p', { class: 'mut' }, 'Henüz kimse katılmadı.')]));
+  }
+  await draw();
 }
 
 start();

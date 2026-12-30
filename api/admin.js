@@ -48,6 +48,8 @@ export default async function handler(req, res) {
       case 'POST media': return await uploadMedia(res, body);
       case 'GET availability': return send(res, 200, await getAvail());
       case 'PUT availability': { const v = await saveAvail(body); await audit('takvim-kaydet', 'availability'); return send(res, 200, { ok: true, ...v }); }
+      case 'GET subscribers': return send(res, 200, { items: (await q(`SELECT id, email, lang, created_at FROM subscribers ORDER BY created_at DESC LIMIT 5000`)).map(fixInts) });
+      case 'DELETE subscriber': return await remove(res, 'subscribers', id, 'abone');
       case 'GET videos': return send(res, 200, { items: (await q(`SELECT id, title, kind, src, mime, size, secs, created_at FROM videos ORDER BY created_at DESC LIMIT 200`)).map(fixInts) });
       case 'POST video': return await saveVideo(res, body);
       case 'DELETE video': return await deleteVideo(res, url.searchParams.get('id'));
