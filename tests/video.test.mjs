@@ -67,5 +67,5 @@ test('e-posta listesi: kayıt, tekrar, doğrulama, admin listeleme ve silme', as
   assert.equal(L.items.length, 1); assert.equal(L.items[0].email, 'ali@example.com'); assert.equal(L.items[0].lang, 'en');
   assert.equal((await fetch(base + '/api/admin/subscribers')).status, 401);
   assert.equal((await A('/api/admin/subscriber?id=' + L.items[0].id, 'DELETE')).status, 200);
-  for (const [p, re] of [['/blog', /Yeni yazı ve ipuçları/], ['/en-blog', /New posts and tips/], ['/', /Listeye katıl/], ['/hesaplayici', /^(?![\s\S]*class="abone")/]]) assert.match(await (await fetch(base + p)).text(), re, p);
+  for (const [p, re] of [['/blog', /^(?![\s\S]*class="abone")/], ['/en-blog', /^(?![\s\S]*class="abone")/], ['/', /^(?![\s\S]*class="abone")/], ['/hesaplayici', /^(?![\s\S]*class="abone")/]]) assert.match(await (await fetch(base + p)).text(), re, p);
 });
