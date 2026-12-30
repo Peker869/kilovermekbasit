@@ -456,7 +456,7 @@ nav a.pill[aria-current="page"] { box-shadow: 0 0 0 3px color-mix(in srgb, var(-
       <label class="chk"><input type="checkbox"><span>30 dakika tempolu yürüdüm</span></label>
       <label class="chk" style="border-bottom:1px solid var(--line)"><input type="checkbox"><span>Dün gece 7 saatten fazla uyudum</span></label>
       <div class="streak"><b id="seri-n">0</b><span>gün seri</span></div>
-      <p class="today-note" id="seri-d" style="margin-top:8px">En az 3 alışkanlığı işaretlediğin art arda günler.</p>
+      <p class="today-note" id="seri-d" style="margin-top:8px">Bugün en az bir alışkanlığı işaretle.</p>
       <p class="today-note" id="bugun-not">İşaretlerin yalnızca bu tarayıcıda saklanır ve her gün sıfırlanır.</p>
     </div>
   </section>
@@ -515,9 +515,11 @@ nav a.pill[aria-current="page"] { box-shadow: 0 0 0 3px color-mix(in srgb, var(-
   }
   function seri() {
     var s = 0, d = new Date();
-    if (cnt(d) < 3) d.setDate(d.getDate() - 1);
-    while (s < 365 && cnt(d) >= 3) { s++; d.setDate(d.getDate() - 1); }
+    if (cnt(d) < 1) d.setDate(d.getDate() - 1);
+    while (s < 365 && cnt(d) >= 1) { s++; d.setDate(d.getDate() - 1); }
     document.getElementById("seri-n").textContent = s;
+    var t = cnt(new Date()), m = document.getElementById("seri-d");
+    if (m) m.textContent = t >= 4 ? "Harika, dört de tamam. İşte böyle devam!" : t >= 1 ? "Yarın senden daha fazlasını bekliyorum." : "Bugün en az bir alışkanlığı işaretle.";
   }
   document.addEventListener("change", function () { setTimeout(seri, 0); });
   seri();
